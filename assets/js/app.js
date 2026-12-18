@@ -145,13 +145,14 @@
           category: cleanString(item.category, 30) || DEFAULT_CATEGORY,
           phrase: cleanString(item.phrase, 140),
           bio: cleanString(item.bio, 320),
-          studied: cleanString(item.studied, 140),
-          likes: cleanString(item.likes, 200),
+          studied: cleanString(item.studied, 220),
+          likes: cleanString(item.likes, 220),
           memory: cleanString(item.memory, 320),
-          now: cleanString(item.now, 240),
+          now: cleanString(item.now, 320),
           city: cleanString(item.city, 40),
           color: pickColor(item.color, PROFILE_COLORS, PROFILE_COLORS[index % PROFILE_COLORS.length]),
           photo: safePhoto(item.photo),
+          source: safeUrl(item.source),
           demo: Boolean(item.demo)
         });
       });
@@ -167,7 +168,8 @@
           name,
           epitaph: cleanString(item.epitaph, 90),
           tribute: cleanString(item.tribute, 600),
-          photo: safePhoto(item.photo)
+          photo: safePhoto(item.photo),
+          source: safeUrl(item.source)
         });
       });
     }
@@ -344,6 +346,7 @@
     profileBio: $("#profile-bio"),
     profileMemory: $("#profile-memory"),
     profileNow: $("#profile-now"),
+    profileSource: $("#profile-source"),
     fieldProfileName: $("#field-profile-name"),
     memoryDialog: $("#memory-dialog"),
     lightbox: $("#lightbox"),
@@ -393,6 +396,7 @@
     memorialName: $("#memorial-name"),
     memorialEpitaph: $("#memorial-epitaph"),
     memorialTribute: $("#memorial-tribute"),
+    memorialSource: $("#memorial-source"),
     fieldMemorialName: $("#field-memorial-name"),
     confirmDialog: $("#confirm-dialog"),
     confirmTitle: $("#confirm-title"),
@@ -491,6 +495,8 @@
       if (profile.category && !categories.includes(profile.category)) categories.push(profile.category);
     });
     categories.sort((a, b) => {
+      if (a === DEFAULT_CATEGORY) return -1;
+      if (b === DEFAULT_CATEGORY) return 1;
       const ia = PREFERRED_CATEGORIES.indexOf(a);
       const ib = PREFERRED_CATEGORIES.indexOf(b);
       const va = ia === -1 ? 99 : ia;
@@ -558,6 +564,7 @@
         </div>
         <h3 class="profile-card__name">${escapeHtml(profile.name)}</h3>
         ${profile.nickname ? `<p class="profile-card__nick">«${escapeHtml(profile.nickname)}»</p>` : ""}
+        ${profile.now ? `<p class="profile-card__role">${escapeHtml(profile.now)}</p>` : ""}
         ${profile.phrase
           ? `<p class="profile-card__phrase">“${escapeHtml(profile.phrase)}”</p>`
           : (incomplete ? '<p class="profile-card__phrase profile-card__phrase--empty">Su historia está por escribirse…</p>' : "")}
@@ -616,6 +623,7 @@
     if (profile.now) blocks.push({ label: "Hoy", text: profile.now });
     const incomplete = isProfileIncomplete(profile);
     const badge = profile.demo ? "Perfil de ejemplo" : (incomplete ? "Por completar" : "");
+    const sourceUrl = safeUrl(profile.source);
 
     els.profileView.innerHTML = `<div class="pv" data-color="${escapeHtml(profile.color)}">
       <div class="pv__visual">
@@ -643,9 +651,14 @@
             : '<section class="pv__block"><h4>Así era</h4><p>Esta historia todavía está por escribir. Si eres tú o alguien de la promo, activa «Personalizar» y cuéntanosla aquí.</p></section>'}
         </div>
         <div class="pv__foot">
-          ${profile.city
-            ? `<span class="pv__city"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>${escapeHtml(profile.city)}</span>`
-            : "<span></span>"}
+          <div class="pv__foot-meta">
+            ${profile.city
+              ? `<span class="pv__city"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>${escapeHtml(profile.city)}</span>`
+              : ""}
+            ${sourceUrl
+              ? `<a class="pv__source" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">Fuente pública <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a>`
+              : ""}
+          </div>
           <button class="btn btn--gold btn--sm edit-only" type="button" data-edit-profile="${escapeHtml(profile.id)}">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg>
             Editar perfil
@@ -857,6 +870,7 @@
     const lit = state.candles.includes(person.id);
     const messages = state.memorialMessages.filter((message) => message.to === person.id);
     const short = getFirstName(person.name);
+    const sourceUrl = safeUrl(person.source);
     const listHtml = messages.length
       ? `<div class="memorial-messages__list" data-messages-for="${escapeHtml(person.id)}">${messages.map(memorialMessageHtml).join("")}</div>`
       : '<p class="memorial-messages__empty">Aún no hay mensajes. Deja el primero y quedará guardado aquí.</p>';
@@ -902,6 +916,9 @@
             Dejar un mensaje
           </button>
         </div>
+        ${sourceUrl
+          ? `<p class="memorial__source"><a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">Fuente pública <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg></a></p>`
+          : ""}
         <div class="memorial-messages">
           <div class="memorial-messages__head">
             <span>Palabras para ${escapeHtml(short)}</span>
@@ -1058,6 +1075,7 @@
     els.memorialName.value = existing ? existing.name : "";
     els.memorialEpitaph.value = existing ? existing.epitaph : "";
     els.memorialTribute.value = existing ? existing.tribute : "";
+    els.memorialSource.value = existing ? existing.source : "";
     updateMemorialPreview();
     openDialog(els.memorialFormDialog);
     window.setTimeout(() => els.memorialName.focus(), 60);
@@ -1071,7 +1089,8 @@
       name: cleanString(els.memorialName.value, 80),
       epitaph: cleanString(els.memorialEpitaph.value, 90),
       tribute: cleanString(els.memorialTribute.value, 600),
-      photo: memorialFormPhoto
+      photo: memorialFormPhoto,
+      source: safeUrl(els.memorialSource.value)
     };
     if (!data.name) {
       els.fieldMemorialName.classList.add("is-invalid");
@@ -1170,6 +1189,7 @@
     els.profileBio.value = existing ? existing.bio : "";
     els.profileMemory.value = existing ? existing.memory : "";
     els.profileNow.value = existing ? existing.now : "";
+    els.profileSource.value = existing ? existing.source : "";
 
     const color = existing ? existing.color : PROFILE_COLORS[state.profiles.length % PROFILE_COLORS.length];
     const colorInput = document.querySelector(`input[name="profile-color"][value="${color}"]`);
@@ -1190,13 +1210,14 @@
       category: cleanString(els.profileCategory.value, 30) || DEFAULT_CATEGORY,
       city: cleanString(els.profileCity.value, 40),
       phrase: cleanString(els.profilePhrase.value, 140),
-      studied: cleanString(els.profileStudied.value, 140),
-      likes: cleanString(els.profileLikes.value, 200),
+      studied: cleanString(els.profileStudied.value, 220),
+      likes: cleanString(els.profileLikes.value, 220),
       bio: cleanString(els.profileBio.value, 320),
       memory: cleanString(els.profileMemory.value, 320),
-      now: cleanString(els.profileNow.value, 240),
+      now: cleanString(els.profileNow.value, 320),
       color: pickColor(getCheckedValue("profile-color"), PROFILE_COLORS, "gold"),
       photo: profileFormPhoto,
+      source: safeUrl(els.profileSource.value),
       demo: false
     };
 

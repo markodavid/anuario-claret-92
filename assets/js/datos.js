@@ -1,11 +1,10 @@
 /*
- * Contenido inicial del anuario Claret ’92.
+ * Contenido del anuario Claret ’92.
  *
- * - "profiles": compañeros y compañeras de la promo. Los nombres fueron suministrados
- *   por la promoción. Los datos personales (gustos, estudios, fotos) se dejan vacíos
- *   para que cada persona los complete voluntariamente desde «Personalizar».
- * - "memorial": compañeros fallecidos. Las fotos se muestran siempre en blanco y negro
- *   y se pueden subir desde «Personalizar» (con autorización de sus familias).
+ * - "profiles": compañeros y compañeras de la promo en orden alfabético.
+ *   Algunos perfiles tienen información tomada de páginas y perfiles públicos
+ *   (se indica en "source"); el resto se completa voluntariamente en «Personalizar».
+ * - "memorial": compañeros fallecidos. Las fotos se muestran siempre en blanco y negro.
  * - "memories": ilustraciones de ejemplo para el álbum (reemplazables por fotos reales).
  * - "messages": mensajes del muro (empieza vacío).
  * - "memorialMessages": mensajes dedicados a los compañeros del memorial.
@@ -15,35 +14,116 @@
  * y luego publicar tus cambios con: npm run publicar -- anuario-claret-92.json
  */
 window.ANUARIO_DATA = {
-  version: "promo-1992-v3",
+  version: "promo-1992-v4",
 
   profiles: [
     { id: "p-adolfo-arias", name: "Adolfo León Arias", category: "Promo ’92", color: "blue" },
     { id: "p-alvaro-perea", name: "Álvaro David Perea", category: "Promo ’92", color: "coral" },
     { id: "p-andres-aroca", name: "Andrés Felipe Aroca", category: "Promo ’92", color: "sky" },
     { id: "p-andres-luna-arce", name: "Andrés Luna Arce", category: "Promo ’92", color: "lilac" },
-    { id: "p-andres-rodrigo-escobar", name: "Andrés Rodrigo Escobar", category: "Promo ’92", color: "gold" },
+    {
+      id: "p-andres-rodrigo-escobar",
+      name: "Andrés Rodrigo Escobar",
+      category: "Artistas",
+      color: "gold",
+      studied: "Literatura (Universidad del Valle) y actuación en la Academia Charles Chaplin.",
+      likes: "La escritura, la narrativa, los artículos de opinión y el teatro.",
+      now: "Escritor, actor de teatro y docente de inglés. Empezó a escribir a los 15 años.",
+      city: "Cali",
+      photo: "assets/fotos/andres-rodrigo-escobar.jpg",
+      source: "https://www.autoreseditores.com/andresrodrigoescobar"
+    },
     { id: "p-cesar-calberto", name: "César Calberto", category: "Promo ’92", color: "sky" },
     { id: "p-daniel-ramirez", name: "Daniel Ramírez", category: "Promo ’92", color: "teal" },
     { id: "p-diego-gordillo", name: "Diego Gordillo", category: "Promo ’92", color: "sky" },
     { id: "p-diego-herrera", name: "Diego Herrera", category: "Promo ’92", color: "gold" },
     { id: "p-fabio-labrada", name: "Fabio Labrada", category: "Promo ’92", color: "sky" },
     { id: "p-guillermo-tascon", name: "Guillermo Alberto Tascón", category: "Promo ’92", color: "lilac" },
-    { id: "p-hans-christensen", name: "Hans Michael Christensen", category: "Promo ’92", color: "coral" },
+    {
+      id: "p-hans-christensen",
+      name: "Hans Michael Christensen",
+      category: "Empresas",
+      color: "coral",
+      now: "Coordinador de Operaciones en Calzado Aliatti SAS (f.nebuloni), Bogotá.",
+      city: "Bogotá",
+      source: "https://co.linkedin.com/in/hans-christensen-a23a4b147"
+    },
     { id: "p-hugo-nader", name: "Hugo Nader", category: "Promo ’92", color: "coral" },
     { id: "p-hugo-rienzi", name: "Hugo Rienzi Mondragón", category: "Promo ’92", color: "teal" },
     { id: "p-jaiber-cardona", name: "Jaiber Cardona", category: "Promo ’92", color: "lilac" },
     { id: "p-jaiber-evelio-cardona", name: "Jaiber Evelio Cardona", category: "Promo ’92", color: "gold" },
     { id: "p-jaime-londono", name: "Jaime Alonso Londoño Matallana", category: "Promo ’92", color: "gold" },
     { id: "p-jesus-david-estrada", name: "Jesús David Estrada", category: "Promo ’92", color: "teal" },
-    { id: "p-john-jairo-alcantara", name: "John Jairo Alcántara", category: "Promo ’92", color: "coral" },
+    {
+      id: "p-john-jairo-alcantara",
+      name: "John Jairo Alcántara",
+      category: "Empresas",
+      color: "coral",
+      studied: "Universidad ICESI (Cali).",
+      likes: "El consumo masivo, el trade marketing y las estrategias comerciales.",
+      now: "Director de Ventas y Gerente de Trade Marketing en consumo masivo (Brinsa S.A., Cali).",
+      city: "Cali",
+      source: "https://co.linkedin.com/in/john-jairo-alc%C3%A1ntara-rojas-ab096284"
+    },
     { id: "p-juan-david-barbosa", name: "Juan David Barbosa", category: "Promo ’92", color: "teal" },
-    { id: "p-julian-villegas", name: "Julián Alberto Villegas", category: "Promo ’92", color: "teal" },
+    {
+      id: "p-julian-villegas",
+      name: "Julián Alberto Villegas",
+      category: "Derecho",
+      color: "teal",
+      studied: "Abogado (Universidad Libre, Cali); especialista en Derecho Procesal Civil (Externado), Derecho Comercial (UPB) y Argumentación Jurídica (UAO); magíster en Derecho (Universidad Santiago de Cali).",
+      likes: "El derecho civil, la argumentación jurídica, la academia y la literatura.",
+      now: "Magistrado de la Sala Civil del Tribunal Superior de Cali desde 2005; expresidente de esa sala (2010) y del Tribunal (2017); miembro de la Academia Colombiana de Jurisprudencia.",
+      city: "Cali",
+      photo: "assets/fotos/julian-villegas.jpg",
+      source: "https://www.uao.edu.co/institucion/egresados/magistrado-de-la-sala-civil-del-tribunal-superior-del-distrito-judicial-de-cali-es-egresado-uao/"
+    },
     { id: "p-julian-parra", name: "Julián Andrés Parra", category: "Promo ’92", color: "blue" },
-    { id: "p-mario-valverde", name: "Mario Valverde", category: "Promo ’92", color: "coral" },
-    { id: "p-marko-garcia", name: "Marko David García", category: "Promo ’92", color: "blue" },
-    { id: "p-mauricio-aragon", name: "Mauricio Andrés Aragón", category: "Promo ’92", color: "gold" },
-    { id: "p-mauricio-castano", name: "Mauricio Castaño Mesa", category: "Promo ’92", color: "lilac" },
+    {
+      id: "p-mario-valverde",
+      name: "Mario Valverde",
+      category: "Oficios",
+      color: "coral",
+      likes: "La ebanistería arquitectónica, el diseño y la fabricación de muebles, y los acabados en madera.",
+      now: "Gerente y propietario de Persianas y Más / Valverde Obras en Cali: ebanistería arquitectónica, mobiliario y acabados.",
+      city: "Cali",
+      photo: "assets/fotos/mario-valverde.jpg",
+      source: "https://www.facebook.com/mario.valverde.353/"
+    },
+    {
+      id: "p-marko-garcia",
+      name: "Marko David García",
+      category: "Tecnología",
+      color: "blue",
+      studied: "Ingeniería; se desempeña en sistemas de información en salud.",
+      likes: "La tecnología, los datos abiertos, el desarrollo de software y los sistemas de información en salud.",
+      now: "Ingeniero; trabaja en HISP Colombia (@HISPColombia) y publica proyectos de código abierto en GitHub como markodavid.",
+      city: "Bogotá",
+      photo: "assets/fotos/marko-david-garcia.jpg",
+      source: "https://github.com/markodavid"
+    },
+    {
+      id: "p-mauricio-aragon",
+      name: "Mauricio Andrés Aragón",
+      category: "Comunicación",
+      color: "gold",
+      studied: "Comunicación social y periodismo; maestría en Periodismo (2015-2017).",
+      likes: "Los medios, los contenidos digitales, las estrategias de comunicación y las buenas noticias.",
+      now: "Director digital de NTN24; antes trabajó en Colprensa (2017-2019) y en el Canal RCN.",
+      city: "Bogotá",
+      source: "https://co.linkedin.com/in/mauricio-aragon"
+    },
+    {
+      id: "p-mauricio-castano",
+      name: "Mauricio Castaño Mesa",
+      category: "Salud",
+      color: "lilac",
+      studied: "Odontología; especialista en Cirugía Oral y Maxilofacial (UNAM, México).",
+      likes: "La cirugía oral y maxilofacial, la investigación y la divulgación científica.",
+      now: "Odontólogo especialista en cirugía oral y maxilofacial en Medellín; autor de publicaciones científicas y participante en espacios gremiales y podcasts.",
+      city: "Medellín",
+      source: "https://medicosdoc.com/perfil-medico/5510/mauricio-castano-mesa/odontologo-medellin"
+    },
     { id: "p-oscar-martinez", name: "Óscar Eduardo Martínez", category: "Promo ’92", color: "blue" },
     { id: "p-paul-cristancho", name: "Paul Hernando Cristancho", category: "Promo ’92", color: "blue" },
     { id: "p-ricardo-jaramillo", name: "Ricardo Jaramillo", category: "Promo ’92", color: "sky" },
@@ -57,8 +137,9 @@ window.ANUARIO_DATA = {
       id: "mem-jaime-alvarez",
       name: "Jaime Alberto Álvarez Upegui",
       epitaph: "Su luz sigue encendida entre nosotros.",
-      tribute: "",
-      photo: ""
+      tribute: "Fue gerente de la Empresa de Recursos Tecnológicos del Valle del Cauca (E.R.T.) y miembro de la junta directiva de Impretics EICE, donde acompañó la transformación de la antigua Imprenta del Valle del Cauca. La promoción lo recuerda con cariño.",
+      photo: "",
+      source: "https://web.archive.org/web/20231128191822/https://impretics.gov.co/jaime-alberto-alvarez-upegui-q-e-p-d/"
     },
     {
       id: "mem-javier-arboleda",

@@ -1122,11 +1122,11 @@
           <div class="field-row">
             <div class="field">
               <label for="profile-studied">¿Qué estudió?</label>
-              <input id="profile-studied" name="studied" type="text" maxlength="140" placeholder="Ej.: Ingeniería, medicina, arte…">
+              <input id="profile-studied" name="studied" type="text" maxlength="220" placeholder="Ej.: Ingeniería, medicina, arte…">
             </div>
             <div class="field">
               <label for="profile-likes">¿Qué le gusta hacer?</label>
-              <input id="profile-likes" name="likes" type="text" maxlength="200" placeholder="Ej.: Música, bicicleta, cocinar…">
+              <input id="profile-likes" name="likes" type="text" maxlength="220" placeholder="Ej.: Música, bicicleta, cocinar…">
             </div>
           </div>
           <div class="field">
@@ -1139,7 +1139,11 @@
           </div>
           <div class="field">
             <label for="profile-now">¿Qué es de su vida hoy?</label>
-            <textarea id="profile-now" name="now" rows="2" maxlength="240" placeholder="A qué se dedica, dónde está, qué cuenta…"></textarea>
+            <textarea id="profile-now" name="now" rows="2" maxlength="320" placeholder="A qué se dedica, dónde está, qué cuenta…"></textarea>
+          </div>
+          <div class="field">
+            <label for="profile-source">Enlace de la fuente pública (opcional)</label>
+            <input id="profile-source" name="source" type="url" maxlength="500" placeholder="https://… (perfil o publicación pública de donde salió la información)">
           </div>
           <div class="form-actions">
             <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
@@ -1344,6 +1348,10 @@
           <div class="field">
             <label for="memorial-tribute">Lo que siempre recordaremos</label>
             <textarea id="memorial-tribute" name="tribute" rows="4" maxlength="600" placeholder="Escribe aquí unas palabras en su memoria…"></textarea>
+          </div>
+          <div class="field">
+            <label for="memorial-source">Enlace de la fuente pública (opcional)</label>
+            <input id="memorial-source" name="source" type="url" maxlength="500" placeholder="https://…">
           </div>
           <div class="form-actions">
             <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>

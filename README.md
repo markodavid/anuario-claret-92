@@ -33,10 +33,27 @@ También puedes abrir `index.html` directamente en el navegador, aunque algunos 
 
 ## Sobre la información personal
 
-- **No se recopilaron datos ni fotos de familiares desde internet.** Los nombres de la promoción fueron suministrados por el usuario; los gustos, estudios y fotos quedan vacíos para que cada compañero (o su familia, si corresponde) los comparta voluntariamente.
+- Los nombres de la promoción fueron suministrados por el usuario. Los perfiles que tienen información adicional la tomaron de **páginas y perfiles públicos** (se indica el enlace en «Fuente pública» dentro de cada ficha).
+- **No se usaron fotos familiares.** Solo se incluyeron **fotos de perfil públicas** o fotografías publicadas en perfiles profesionales, institucionales o de autor (ver fuentes abajo). Las fotos quedaron guardadas en `assets/fotos/`.
+- Los perfiles que aún no tienen información pública verificable quedan como **«Por completar»** para que cada compañero los llene voluntariamente.
+- Las coincidencias se hicieron por nombre completo y contexto (ciudad, edad aproximada, formación o trayectoria). Si alguna coincidencia no corresponde a la persona de la promoción, se puede editar o eliminar en modo edición.
 - Los nombres se normalizaron en tildes y mayúsculas. En la lista original aparecían **«Jaiber Evelio Cardona»** y **«Jaiber Cardona»**; se dejaron como dos entradas separadas por si son dos personas distintas. Si es la misma persona, elimina una desde **Personalizar → editar → eliminar**.
 - Las **fotos de los compañeros fallecidos** deben subirse solo con autorización de sus familias. El sistema las muestra siempre en blanco y negro.
 - Los mensajes del muro y del memorial se guardan en el navegador de quien los escribe. Para que los vea todo el mundo, exporta y publica los datos (ver abajo).
+
+### Fuentes públicas consultadas
+
+| Perfil | Información / foto | Fuente |
+| --- | --- | --- |
+| Andrés Rodrigo Escobar | Literatura, teatro, escritura y foto de autor | [AutoresEditores](https://www.autoreseditores.com/andresrodrigoescobar) · [Cazvid](https://cazvid.com/es/cazume/andres-rodrigo-escobar-arias-ba8e63) |
+| Hans Michael Christensen | Coordinador de Operaciones, Bogotá | [LinkedIn público](https://co.linkedin.com/in/hans-christensen-a23a4b147) |
+| John Jairo Alcántara | Ventas y trade marketing, Cali | [LinkedIn público](https://co.linkedin.com/in/john-jairo-alc%C3%A1ntara-rojas-ab096284) |
+| Julián Alberto Villegas | Trayectoria como magistrado, formación y foto | [UAO Egresados](https://www.uao.edu.co/institucion/egresados/magistrado-de-la-sala-civil-del-tribunal-superior-del-distrito-judicial-de-cali-es-egresado-uao/) |
+| Mario Valverde | Persianas y Más / Valverde Obras, Cali, y foto de perfil pública | [Facebook](https://www.facebook.com/mario.valverde.353/) · [Instagram](https://www.instagram.com/valverdeobras/) |
+| Marko David García | HISP Colombia, GitHub, ubicación y avatar público | [GitHub](https://github.com/markodavid) |
+| Mauricio Andrés Aragón | Periodismo y medios digitales | [LinkedIn público](https://co.linkedin.com/in/mauricio-aragon) · [Fundación ANDI](https://www.facebook.com/FundacionANDI/videos/mauricio-arag%C3%B3n-colprensa/306131309892389/) |
+| Mauricio Castaño Mesa | Odontología, cirugía oral y maxilofacial | [MedicosDoc](https://medicosdoc.com/perfil-medico/5510/mauricio-castano-mesa/odontologo-medellin) · [SciELO](https://www.scielo.org.mx/j/rom/a/FkShpgswRmTrYkrVSksdrYk/?lang=es) |
+| Jaime Alberto Álvarez Upegui (memorial) | Junta directiva de Impretics EICE y gerencia de la E.R.T. | [Impretics EICE (archivo)](https://web.archive.org/web/20231128191822/https://impretics.gov.co/jaime-alberto-alvarez-upegui-q-e-p-d/) · [Asamblea del Valle](https://asamblea.valledelcauca.gov.co/publicaciones/12454/durante-debate-de-control-politico-empresa-de-recursos-tecnologicos-ert-anuncio-que-cerrara-el-2010-con-superavit-de-102-millones-comision-de-diputados-acompanara-proceso-de-fortalecimiento-financiero-de-la-entidad/) |
 
 ## Personalizar el anuario
 

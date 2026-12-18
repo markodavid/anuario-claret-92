@@ -1117,7 +1117,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
   gap: 12px 14px;
   margin: 30px 0 30px;
 }
-.search-box { position: relative; flex: 1 1 250px; max-width: 330px; }
+.search-box { position: relative; flex: 1 1 250px; max-width: 380px; }
 .search-box > .icon {
   position: absolute;
   left: 16px; top: 50%;
@@ -1162,7 +1162,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
 }
 .search-box__clear:hover { background: rgba(247, 239, 221, 0.26); }
 .search-box__clear .icon { width: 14px; height: 14px; }
-.filter-chips { display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 420px; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 100%; order: 3; }
 .chip {
   display: inline-flex;
   align-items: center;
@@ -1180,7 +1180,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
 .chip:hover { border-color: var(--gold-soft); color: var(--cream); transform: translateY(-1px); }
 .chip.is-active { background: var(--gold); border-color: var(--gold); color: var(--navy); }
 .chip__count { font-family: var(--font-mono); font-size: 0.62rem; opacity: 0.72; }
-.profiles__add { margin-left: auto; flex-shrink: 0; }
+.profiles__add { order: 2; margin-left: auto; flex-shrink: 0; }
 
 .profile-grid {
   display: grid;
@@ -1282,6 +1282,17 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
   font-weight: 600;
   line-height: 1.05;
   color: var(--coral-deep);
+}
+.profile-card__role {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 2px 0 10px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
 }
 .profile-card__phrase {
   margin: 0 0 18px;
@@ -2378,14 +2389,20 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
 }
 .pv__num {
   position: absolute;
-  left: 16px; bottom: 14px;
+  left: 14px; bottom: 14px;
   z-index: 2;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: rgba(8, 20, 42, 0.58);
+  color: #f7efdd;
   font-family: var(--font-mono);
-  font-size: 0.58rem;
+  font-size: 0.56rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
   text-transform: uppercase;
-  opacity: 0.8;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
 }
 .pv__badge {
   position: absolute;
@@ -2473,6 +2490,25 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 6px); }
   color: var(--ink-mute);
 }
 .pv__city .icon { width: 15px; height: 15px; color: var(--coral); }
+.pv__foot-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-width: 0; }
+.pv__source {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(42, 86, 140, 0.35);
+  color: var(--blue);
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.pv__source:hover { color: var(--coral-deep); border-color: currentColor; }
+.pv__source .icon { width: 13px; height: 13px; }
 
 /* --- Formularios en diálogo --- */
 .form-head {
@@ -3148,6 +3184,27 @@ body.is-editing .toast { bottom: 104px; }
   color: rgba(247, 239, 221, 0.5);
 }
 .memorial__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.memorial__source {
+  margin: 12px 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.memorial__source a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(247, 239, 221, 0.22);
+  color: rgba(247, 239, 221, 0.58);
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.memorial__source a:hover { color: var(--gold-soft); border-color: var(--gold-soft); }
+.memorial__source .icon { width: 12px; height: 12px; }
 .memorial-messages {
   margin-top: 22px;
   padding-top: 16px;
