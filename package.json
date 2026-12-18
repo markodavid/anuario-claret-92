@@ -1,0 +1,10 @@
+{
+  "name": "claret-92-anuario",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anuario digital de la Promoción 1992 del Colegio Claret de Cali",
+  "scripts": {
+    "start": "node scripts/servidor.mjs",
+    "publicar": "node scripts/publicar.mjs"
+  }
+}

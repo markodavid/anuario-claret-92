@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claret ’92 · Anuario de la Promoción 1992 | Colegio Claret de Cali</title>
+  <meta name="description" content="Anuario digital de la Promoción 1992 del Colegio Claret de Cali: compañeros, recuerdos, álbum, playlist y muro de mensajes. La amistad no se gradúa.">
+  <meta name="theme-color" content="#13284a">
+  <meta property="og:title" content="Claret ’92 · La amistad no se gradúa">
+  <meta property="og:description" content="Anuario digital de la Promoción 1992 del Colegio Claret de Cali. Vuelve al patio, al salón y a las risas que siguen sonando igual.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ============ SPRITE: iconos e ilustraciones ============ -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-crest" viewBox="0 0 120 140">
+      <g fill="none" stroke="currentColor" stroke-linejoin="round">
+        <path d="M60 5 L112 21 V68 C112 100 88 122 60 135 C32 122 8 100 8 68 V21 Z" stroke-width="3.5"/>
+        <path d="M60 15 L103 28 V67 C103 94 83 113 60 124 C37 113 17 94 17 67 V28 Z" stroke-width="1.6" opacity=".65"/>
+        <path d="M60 24 V33 M47 28 l4 8 M73 28 l-4 8 M35 22 H24 M85 22 H96" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M60 58 C51 51 40 50 30 52 V80 C41 78 51 80 60 86 C69 80 79 78 90 80 V52 C80 50 69 51 60 58 Z" stroke-width="2.8"/>
+        <path d="M60 58 V86" stroke-width="2"/>
+        <path d="M37 60 q9 -1 16 4 M37 67 q9 -1 16 4 M67 64 q9 -5 16 -4 M67 71 q9 -5 16 -4" stroke-width="1.6" opacity=".7"/>
+        <text x="60" y="108" text-anchor="middle" font-family="'Space Mono', monospace" font-size="14" font-weight="700" fill="currentColor" stroke="none" letter-spacing="1">1992</text>
+      </g>
+    </symbol>
+
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3z"/><path d="M14 6l4 4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.6M8.2 13.2l7.6 4.6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5.5v13l11-6.5-11-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 20h14"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7.5 9.5L12 5l4.5 4.5M5 20h14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3L4 9.5M4 4.5v5h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-6 6.5-11a6.5 6.5 0 1 0-13 0c0 5 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 36">
+      <defs>
+        <radialGradient id="flameGrad" cx="50%" cy="72%" r="62%">
+          <stop offset="0" stop-color="#fffbe8"/><stop offset=".32" stop-color="#ffe38c"/>
+          <stop offset=".68" stop-color="#ffb03c"/><stop offset="1" stop-color="#ff6a18"/>
+        </radialGradient>
+      </defs>
+      <path d="M12 1 C15 10 22 16 20 25 C18.5 32.5 12 35.5 8.5 34 C3.5 31.5 2 25 4 19 C5.5 14 9 11 12 1 Z" fill="url(#flameGrad)"/>
+      <path d="M12 16 C14 21 16 24 14.5 28.5 C13.5 31 10 31.5 8.5 29 C7 26 9 22 12 16 Z" fill="#fff8d9" opacity=".85"/>
+    </symbol>
+
+    <!-- ===== Ilustraciones del álbum ===== -->
+    <symbol id="art-patio" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#a9c9dc"/>
+      <circle cx="326" cy="64" r="48" fill="none" stroke="#f7eedb" stroke-width="2" opacity=".55"/>
+      <circle cx="326" cy="64" r="58" fill="none" stroke="#f7eedb" stroke-width="2" stroke-dasharray="2 10" opacity=".7"/>
+      <circle cx="326" cy="64" r="30" fill="#edb847"/>
+      <g fill="#f7eedb" opacity=".85">
+        <ellipse cx="80" cy="48" rx="36" ry="10"/><ellipse cx="108" cy="42" rx="24" ry="10"/>
+        <ellipse cx="196" cy="82" rx="26" ry="7"/>
+      </g>
+      <g fill="none" stroke="#14284b" stroke-width="2" stroke-linecap="round">
+        <path d="M128 92q6-6 12 0q6-6 12 0"/><path d="M222 50q5-5 10 0q5-5 10 0"/>
+      </g>
+      <path d="M0 176 L64 118 L122 158 L186 104 L250 154 L308 124 L400 170 V220 H0 Z" fill="#3f7f79"/>
+      <path d="M0 190 L84 144 L152 176 L228 134 L300 172 L356 148 L400 174 V220 H0 Z" fill="#2f6a66"/>
+      <rect y="200" width="400" height="100" fill="#d98968"/>
+      <path d="M0 204 H400" stroke="#f7eedb" stroke-width="4" opacity=".7"/>
+      <path d="M40 300 L140 208 M360 300 L260 208 M200 208 V300" stroke="#f7eedb" stroke-width="3" opacity=".65"/>
+      <ellipse cx="200" cy="258" rx="46" ry="22" fill="none" stroke="#f7eedb" stroke-width="3" opacity=".65"/>
+      <g>
+        <rect x="104" y="132" width="192" height="82" fill="#f7eedb"/>
+        <path d="M96 132 L200 98 L304 132 Z" fill="#14284b"/>
+        <rect x="184" y="84" width="32" height="26" fill="#f7eedb"/>
+        <path d="M178 86 L200 68 L222 86 Z" fill="#db5a42"/>
+        <path d="M200 68V44" stroke="#14284b" stroke-width="2.5"/>
+        <path d="M200 45 L222 51 L200 58 Z" fill="#edb847"/>
+        <g fill="#2a568c">
+          <rect x="120" y="146" width="20" height="28" rx="2"/><rect x="152" y="146" width="20" height="28" rx="2"/>
+          <rect x="228" y="146" width="20" height="28" rx="2"/><rect x="260" y="146" width="20" height="28" rx="2"/>
+        </g>
+        <g stroke="#f7eedb" stroke-width="2"><path d="M130 146v28M162 146v28M238 146v28M270 146v28"/></g>
+        <path d="M186 214 V172 a14 14 0 0 1 28 0 V214 Z" fill="#db5a42"/>
+        <path d="M200 172 V214" stroke="#f7eedb" stroke-width="2"/>
+        <circle cx="207" cy="194" r="1.8" fill="#edb847"/>
+        <rect x="176" y="214" width="48" height="6" fill="#d9c6a3"/>
+        <rect x="168" y="220" width="64" height="6" fill="#c7b28b"/>
+        <rect x="158" y="122" width="84" height="8" rx="2" fill="#edb847"/>
+      </g>
+      <g>
+        <rect x="46" y="150" width="10" height="78" rx="4" fill="#8c5e43"/>
+        <circle cx="51" cy="136" r="34" fill="#2f7a70"/><circle cx="28" cy="150" r="22" fill="#3d8a7b"/><circle cx="74" cy="150" r="22" fill="#25645c"/><circle cx="38" cy="124" r="16" fill="#3d8a7b"/>
+        <rect x="344" y="156" width="10" height="72" rx="4" fill="#8c5e43"/>
+        <circle cx="349" cy="140" r="30" fill="#2f7a70"/><circle cx="326" cy="154" r="20" fill="#3d8a7b"/><circle cx="370" cy="154" r="20" fill="#25645c"/>
+      </g>
+      <g>
+        <path d="M312 214V126" stroke="#14284b" stroke-width="5" stroke-linecap="round"/>
+        <rect x="286" y="114" width="34" height="24" rx="2" fill="#f7eedb" stroke="#14284b" stroke-width="3"/>
+        <path d="M300 138h14l-3 14h-8z" fill="none" stroke="#db5a42" stroke-width="2.5"/>
+        <path d="M292 122h18v8h-18z" fill="none" stroke="#db5a42" stroke-width="2"/>
+      </g>
+      <g transform="translate(250 252)">
+        <circle r="14" fill="#edb847" stroke="#14284b" stroke-width="2.5"/>
+        <path d="M-13 0h26M0 -13c-6 8-6 18 0 26M0 -13c6 8 6 18 0 26" fill="none" stroke="#14284b" stroke-width="2"/>
+      </g>
+      <g transform="translate(76 250)">
+        <rect x="-18" y="-22" width="36" height="42" rx="9" fill="#db5a42"/>
+        <path d="M-8 -22c0-10 16-10 16 0" fill="none" stroke="#14284b" stroke-width="3"/>
+        <rect x="-11" y="-4" width="22" height="14" rx="4" fill="#f7eedb" opacity=".85"/>
+      </g>
+    </symbol>
+
+    <symbol id="art-salon" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#ead9bb"/>
+      <rect y="218" width="400" height="82" fill="#c9a77a"/>
+      <path d="M0 218 H400" stroke="#8c5e43" stroke-width="4"/>
+      <rect x="296" y="44" width="78" height="112" rx="3" fill="#a9c9dc" stroke="#14284b" stroke-width="5"/>
+      <path d="M335 44v112M296 100h78" stroke="#14284b" stroke-width="4"/>
+      <circle cx="352" cy="74" r="14" fill="#edb847"/>
+      <path d="M296 156 L374 156 L300 220 H250 Z" fill="#f7eedb" opacity=".32"/>
+      <path d="M288 38 q22 36 8 122 h-16 V38z" fill="#db5a42"/>
+      <rect x="36" y="44" width="220" height="132" rx="4" fill="#8c5e43"/>
+      <rect x="44" y="52" width="204" height="116" rx="2" fill="#1f4d48"/>
+      <g fill="none" stroke="#f7eedb" stroke-width="3" stroke-linecap="round" opacity=".9">
+        <path d="M64 78 h56 M64 92 h38"/>
+        <path d="M64 118 q14 -14 28 0 q14 14 28 0"/>
+        <path d="M142 112 l12 14 M154 112 l-12 14"/>
+        <path d="M174 126 h16 M182 118 v16"/>
+      </g>
+      <text x="64" y="152" font-family="Caveat, cursive" font-size="22" fill="#edb847" transform="rotate(-3 64 152)">Claret ’92</text>
+      <path d="M224 70 c-5-10-22-5-16 8 c3 6 16 16 16 16 s13-10 16-16 c6-13-11-18-16-8z" fill="none" stroke="#f0a58f" stroke-width="3"/>
+      <rect x="44" y="170" width="204" height="7" fill="#a97a55"/>
+      <rect x="86" y="168" width="16" height="4" rx="2" fill="#f7eedb"/>
+      <rect x="140" y="168" width="12" height="4" rx="2" fill="#edb847"/>
+      <circle cx="276" cy="72" r="16" fill="#f7eedb" stroke="#14284b" stroke-width="4"/>
+      <path d="M276 72 V62 M276 72 l8 5" stroke="#14284b" stroke-width="2.5" stroke-linecap="round"/>
+      <g>
+        <rect x="36" y="214" width="118" height="16" rx="3" fill="#b5794d"/>
+        <path d="M48 230 v42 M142 230 v42" stroke="#14284b" stroke-width="5" stroke-linecap="round"/>
+        <rect x="50" y="198" width="42" height="16" rx="2" fill="#f7eedb" transform="rotate(-6 50 198)"/>
+        <path d="M54 204 h22 M58 210 h12" stroke="#2a568c" stroke-width="2"/>
+        <rect x="108" y="200" width="8" height="14" rx="2" fill="#db5a42"/>
+        <rect x="160" y="226" width="112" height="16" rx="3" fill="#b5794d"/>
+        <path d="M172 242 v46 M260 242 v46" stroke="#14284b" stroke-width="5" stroke-linecap="round"/>
+        <rect x="180" y="208" width="42" height="16" rx="2" fill="#f7eedb" transform="rotate(4 180 208)"/>
+        <rect x="232" y="210" width="26" height="14" rx="2" fill="#2f7a70"/>
+        <rect x="288" y="214" width="94" height="16" rx="3" fill="#b5794d"/>
+        <path d="M298 230 v42 M372 230 v42" stroke="#14284b" stroke-width="5" stroke-linecap="round"/>
+        <rect x="306" y="198" width="46" height="16" rx="2" fill="#f7eedb" transform="rotate(-4 306 198)"/>
+        <circle cx="358" cy="198" r="15" fill="#2a568c"/>
+        <path d="M345 196 q13 -8 27 2 M352 186 q6 10 2 21" fill="none" stroke="#6f9a72" stroke-width="4" stroke-linecap="round"/>
+        <path d="M358 213 v6 M350 224 h16" stroke="#14284b" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="200" cy="292" rx="160" ry="8" fill="#8c5e43" opacity=".22"/>
+    </symbol>
+
+    <symbol id="art-bus" viewBox="0 0 400 300">
+      <defs>
+        <linearGradient id="busSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f4c76a"/><stop offset=".62" stop-color="#f0a98a"/><stop offset="1" stop-color="#db6f58"/>
+        </linearGradient>
+      </defs>
+      <rect width="400" height="300" fill="url(#busSky)"/>
+      <circle cx="310" cy="86" r="38" fill="#f7eedb" opacity=".92"/>
+      <circle cx="310" cy="86" r="52" fill="none" stroke="#f7eedb" stroke-width="2" opacity=".4" stroke-dasharray="3 9"/>
+      <path d="M0 190 L58 132 L118 170 L186 114 L252 164 L316 128 L400 178 V220 H0 Z" fill="#2f5f6b"/>
+      <path d="M0 204 L84 150 L160 186 L240 146 L330 196 L400 164 V230 H0 Z" fill="#1f4d48"/>
+      <g fill="#f7eedb" opacity=".65"><ellipse cx="82" cy="54" rx="40" ry="8"/><ellipse cx="108" cy="46" rx="24" ry="8"/><ellipse cx="242" cy="42" rx="26" ry="6"/></g>
+      <rect y="214" width="400" height="86" fill="#3a3f4c"/>
+      <path d="M0 226 H400" stroke="#f7eedb" stroke-width="3" opacity=".55"/>
+      <g fill="#edb847"><rect x="20" y="272" width="44" height="6" rx="3"/><rect x="110" y="272" width="44" height="6" rx="3"/><rect x="200" y="272" width="44" height="6" rx="3"/><rect x="290" y="272" width="44" height="6" rx="3"/><rect x="380" y="272" width="44" height="6" rx="3"/></g>
+      <g transform="translate(44 214)">
+        <path d="M0 0 C4 -40 2 -80 -4 -116" fill="none" stroke="#14284b" stroke-width="7" stroke-linecap="round"/>
+        <g fill="#2f7a70">
+          <path d="M-4 -116 C-34 -132 -56 -118 -62 -96 C-40 -106 -20 -110 -4 -116z"/>
+          <path d="M-4 -116 C24 -138 54 -130 66 -108 C42 -114 18 -114 -4 -116z"/>
+          <path d="M-4 -116 C-8 -148 -32 -164 -54 -164 C-34 -146 -18 -130 -4 -116z"/>
+          <path d="M-4 -116 C8 -150 30 -164 52 -162 C32 -144 14 -128 -4 -116z"/>
+          <path d="M-4 -116 C-24 -102 -38 -80 -36 -60 C-22 -78 -12 -98 -4 -116z"/>
+        </g>
+      </g>
+      <g fill="#14284b">
+        <path d="M88 96 v-26 l20 -5 v26" fill="none" stroke="#14284b" stroke-width="3"/>
+        <ellipse cx="83" cy="98" rx="7" ry="5"/><ellipse cx="103" cy="93" rx="7" ry="5"/>
+        <path d="M126 72 v-18 l14 -4 v18" fill="none" stroke="#14284b" stroke-width="2.5"/>
+        <ellipse cx="122" cy="73" rx="5" ry="4"/><ellipse cx="136" cy="70" rx="5" ry="4"/>
+      </g>
+      <g>
+        <ellipse cx="220" cy="258" rx="150" ry="10" fill="#111827" opacity=".28"/>
+        <rect x="86" y="112" width="270" height="122" rx="24" fill="#2a568c"/>
+        <path d="M86 178 H356 V206 H86z" fill="#f7eedb"/>
+        <path d="M86 198 H356 V208 H86z" fill="#edb847"/>
+        <path d="M120 112 V104 H326 V112" fill="none" stroke="#14284b" stroke-width="4"/>
+        <rect x="150" y="88" width="46" height="18" rx="4" fill="#db5a42"/>
+        <rect x="204" y="92" width="34" height="14" rx="3" fill="#edb847"/>
+        <g fill="#a9c9dc" stroke="#14284b" stroke-width="3">
+          <rect x="104" y="128" width="44" height="34" rx="6"/><rect x="158" y="128" width="44" height="34" rx="6"/>
+          <rect x="212" y="128" width="44" height="34" rx="6"/><rect x="266" y="128" width="44" height="34" rx="6"/>
+        </g>
+        <g fill="#14284b">
+          <circle cx="126" cy="152" r="8"/><path d="M111 162 q15 -12 30 0z"/>
+          <circle cx="181" cy="150" r="8"/><path d="M166 162 q15 -12 30 0z"/>
+          <circle cx="236" cy="152" r="8"/><path d="M221 162 q15 -12 30 0z"/>
+          <circle cx="289" cy="150" r="8"/><path d="M274 162 q15 -12 30 0z"/>
+        </g>
+        <path d="M324 130 q22 2 28 26 v8 h-28z" fill="#a9c9dc" stroke="#14284b" stroke-width="3"/>
+        <circle cx="348" cy="192" r="6" fill="#edb847"/>
+        <circle cx="142" cy="236" r="24" fill="#14284b"/><circle cx="142" cy="236" r="10" fill="#f7eedb"/>
+        <circle cx="302" cy="236" r="24" fill="#14284b"/><circle cx="302" cy="236" r="10" fill="#f7eedb"/>
+        <text x="104" y="194" font-family="'Space Mono', monospace" font-size="11" font-weight="700" fill="#14284b" letter-spacing="1.4">RUTA CLARET · PROMO 92</text>
+      </g>
+      <g stroke="#f7eedb" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="M24 188 h34"/><path d="M12 200 h26"/></g>
+    </symbol>
+
+    <symbol id="art-recreo" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#3b857b"/>
+      <rect width="400" height="66" fill="#a9c9dc"/>
+      <g fill="#f7eedb" opacity=".8"><ellipse cx="92" cy="30" rx="34" ry="8"/><ellipse cx="118" cy="24" rx="22" ry="8"/><ellipse cx="312" cy="42" rx="28" ry="6"/></g>
+      <path d="M0 68 H400" stroke="#f7eedb" stroke-width="4" opacity=".8"/>
+      <circle cx="372" cy="8" r="34" fill="#edb847"/>
+      <ellipse cx="44" cy="246" rx="86" ry="40" transform="rotate(-18 44 246)" fill="#1f5c55" opacity=".5"/>
+      <ellipse cx="380" cy="132" rx="56" ry="24" transform="rotate(-22 380 132)" fill="#1f5c55" opacity=".5"/>
+      <g transform="translate(150 76) rotate(-9)">
+        <g fill="none" stroke="#f7eedb" stroke-width="3.5" stroke-linejoin="round">
+          <rect x="0" y="0" width="46" height="46"/><rect x="0" y="46" width="46" height="46"/>
+          <rect x="-46" y="92" width="46" height="46"/><rect x="0" y="92" width="46" height="46"/>
+          <rect x="0" y="138" width="46" height="46"/>
+          <path d="M0 184 a23 23 0 0 1 46 0"/>
+        </g>
+        <g font-family="'Space Mono', monospace" font-size="17" font-weight="700" fill="#f7eedb" text-anchor="middle">
+          <text x="23" y="31">1</text><text x="23" y="77">2</text><text x="-23" y="122">3</text><text x="23" y="122">4</text><text x="23" y="168">5</text><text x="23" y="214">6</text>
+        </g>
+        <ellipse cx="-30" cy="112" rx="9" ry="5" fill="#edb847" stroke="#14284b" stroke-width="2"/>
+      </g>
+      <g transform="translate(302 196)">
+        <ellipse cx="8" cy="42" rx="36" ry="8" fill="#14284b" opacity=".22"/>
+        <circle r="34" fill="#f7eedb" stroke="#14284b" stroke-width="3"/>
+        <path d="M0 -16 l15 11 -6 18 h-18 l-6 -18z" fill="#14284b"/>
+        <path d="M0 -34 v18 M-15 -5 l-16 -7 M15 -5 l16 -7 M9 13 l10 14 M-9 13 l-10 14" stroke="#14284b" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 -18 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#edb847"/>
+      </g>
+      <g transform="translate(64 214) rotate(-8)">
+        <ellipse cx="0" cy="44" rx="34" ry="7" fill="#14284b" opacity=".18"/>
+        <rect x="-26" y="-34" width="52" height="72" rx="4" fill="#db5a42"/>
+        <rect x="-26" y="-34" width="52" height="14" rx="3" fill="#f7eedb"/>
+        <path d="M10 -34 L22 -62" stroke="#14284b" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="0" cy="12" r="15" fill="#edb847"/>
+        <text x="0" y="17" text-anchor="middle" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#14284b">JUGO</text>
+      </g>
+      <g transform="translate(222 244)">
+        <ellipse cx="0" cy="20" rx="24" ry="6" fill="#14284b" opacity=".18"/>
+        <path d="M0 -14 c-20 -12 -28 12 -16 26 c8 10 12 8 16 4 c4 4 8 6 16 -4 c12 -14 4 -38 -16 -26z" fill="#db5a42"/>
+        <path d="M0 -16 q2 -12 12 -14" fill="none" stroke="#14284b" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M2 -24 q12 -14 22 -4 q-10 10 -22 4z" fill="#edb847"/>
+      </g>
+      <g fill="#edb847"><path d="M74 116 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/><path d="M336 104 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity=".85"/></g>
+    </symbol>
+
+    <symbol id="art-festival" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#14284b"/>
+      <g opacity=".28">
+        <path d="M70 0 L150 232 H34 Z" fill="#edb847"/>
+        <path d="M330 0 L370 232 H250 Z" fill="#db5a42"/>
+        <path d="M200 0 L258 232 H142 Z" fill="#a9c9dc"/>
+      </g>
+      <rect y="230" width="400" height="70" fill="#0d1c37"/>
+      <path d="M0 230 H400" stroke="#edb847" stroke-width="4"/>
+      <ellipse cx="200" cy="248" rx="130" ry="16" fill="#edb847" opacity=".18"/>
+      <path d="M0 0 H74 q10 88 -8 170 q-16 44 6 76 H0z" fill="#db5a42"/>
+      <path d="M400 0 H326 q-10 88 8 170 q16 44 -6 76 H400z" fill="#db5a42"/>
+      <g fill="none" stroke="#b23f2c" stroke-width="4" opacity=".7">
+        <path d="M22 0 q12 110 -2 230"/><path d="M50 0 q8 100 0 230"/>
+        <path d="M378 0 q-12 110 2 230"/><path d="M350 0 q-8 100 0 230"/>
+      </g>
+      <path d="M60 0 H340 V26 q-35 26 -70 0 q-35 26 -70 0 q-35 26 -70 0 q-35 26 -70 0z" fill="#b23f2c"/>
+      <g>
+        <path d="M84 38 H316" stroke="#f7eedb" stroke-width="2" opacity=".7"/>
+        <path d="M96 38 l14 22 l14 -22z" fill="#edb847"/><circle cx="110" cy="51" r="4" fill="#14284b"/>
+        <path d="M130 38 l14 22 l14 -22z" fill="#a9c9dc"/><circle cx="144" cy="51" r="4" fill="#14284b"/>
+        <path d="M164 38 l14 22 l14 -22z" fill="#f0a58f"/><circle cx="178" cy="51" r="4" fill="#14284b"/>
+        <path d="M198 38 l14 22 l14 -22z" fill="#edb847"/><circle cx="212" cy="51" r="4" fill="#14284b"/>
+        <path d="M232 38 l14 22 l14 -22z" fill="#a9c9dc"/><circle cx="246" cy="51" r="4" fill="#14284b"/>
+        <path d="M266 38 l14 22 l14 -22z" fill="#f0a58f"/><circle cx="280" cy="51" r="4" fill="#14284b"/>
+      </g>
+      <g>
+        <rect x="86" y="158" width="46" height="82" rx="5" fill="#0d1c37" stroke="#2a568c" stroke-width="3"/>
+        <circle cx="109" cy="182" r="13" fill="#2a568c"/><circle cx="109" cy="182" r="5" fill="#0d1c37"/>
+        <circle cx="109" cy="216" r="17" fill="#2a568c"/><circle cx="109" cy="216" r="7" fill="#0d1c37"/>
+        <rect x="268" y="158" width="46" height="82" rx="5" fill="#0d1c37" stroke="#2a568c" stroke-width="3"/>
+        <circle cx="291" cy="182" r="13" fill="#2a568c"/><circle cx="291" cy="182" r="5" fill="#0d1c37"/>
+        <circle cx="291" cy="216" r="17" fill="#2a568c"/><circle cx="291" cy="216" r="7" fill="#0d1c37"/>
+      </g>
+      <g>
+        <circle cx="200" cy="118" r="17" fill="#edb847"/>
+        <circle cx="200" cy="98" r="8" fill="#f7eedb"/>
+        <path d="M200 138 q-17 8 -15 42 l-14 54 h58 l-14 -54 q2 -34 -15 -42z" fill="#f7eedb"/>
+        <path d="M187 150 q-26 -24 -40 -50" fill="none" stroke="#f7eedb" stroke-width="9" stroke-linecap="round"/>
+        <path d="M213 150 q18 12 14 36" fill="none" stroke="#f7eedb" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <g>
+        <path d="M228 190 L242 164" stroke="#14284b" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="244" cy="158" r="9" fill="#edb847" stroke="#14284b" stroke-width="3"/>
+        <path d="M226 190 v34 M214 224 h24" stroke="#14284b" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g fill="#edb847">
+        <path d="M138 100 v-22 l18 -4 v22" fill="none" stroke="#edb847" stroke-width="3"/>
+        <ellipse cx="133" cy="101" rx="7" ry="5"/><ellipse cx="151" cy="97" rx="7" ry="5"/>
+      </g>
+      <g fill="#f0a58f">
+        <path d="M254 92 v-20 l16 -4 v20" fill="none" stroke="#f0a58f" stroke-width="3"/>
+        <ellipse cx="249" cy="93" rx="6" ry="4.5"/><ellipse cx="265" cy="89" rx="6" ry="4.5"/>
+      </g>
+      <g fill="#edb847"><path d="M170 70 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/><path d="M236 66 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/></g>
+      <g fill="#0d1c37">
+        <circle cx="30" cy="292" r="20"/><circle cx="86" cy="296" r="18"/><circle cx="140" cy="292" r="22"/><circle cx="262" cy="294" r="20"/><circle cx="318" cy="292" r="22"/><circle cx="372" cy="296" r="18"/>
+      </g>
+      <g fill="none" stroke="#edb847" stroke-width="4" stroke-linecap="round">
+        <path d="M40 292 q8 -20 16 0"/><path d="M252 292 q8 -20 16 0"/>
+      </g>
+    </symbol>
+
+    <symbol id="art-grado" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="#f4e4c5"/>
+      <g opacity=".32" stroke="#edb847" stroke-width="14">
+        <path d="M200 132 L-20 20"/><path d="M200 132 L30 -30"/><path d="M200 132 L140 -40"/><path d="M200 132 L260 -40"/><path d="M200 132 L370 -30"/><path d="M200 132 L420 20"/><path d="M200 132 L420 140"/><path d="M200 132 L-20 140"/>
+      </g>
+      <circle cx="200" cy="128" r="106" fill="#edb847" opacity=".9"/>
+      <circle cx="200" cy="128" r="106" fill="none" stroke="#f7eedb" stroke-width="3" stroke-dasharray="3 9"/>
+      <rect y="244" width="400" height="56" fill="#c98663"/>
+      <path d="M0 246 H400" stroke="#14284b" stroke-width="4"/>
+      <path d="M30 246 L10 300 M120 246 L110 300 M200 246 V300 M280 246 L290 300 M370 246 L390 300" stroke="#a56548" stroke-width="3" opacity=".7"/>
+      <g>
+        <path d="M386 250 q-6 -50 2 -92" fill="none" stroke="#8c5e43" stroke-width="2"/>
+        <circle cx="384" cy="150" r="18" fill="#db5a42"/><path d="M384 168 l-5 10 10 0z" fill="#db5a42"/>
+        <path d="M20 248 q8 -44 0 -80" fill="none" stroke="#8c5e43" stroke-width="2"/>
+        <circle cx="21" cy="158" r="16" fill="#2f7a70"/><path d="M21 174 l-5 9 10 0z" fill="#2f7a70"/>
+      </g>
+      <g opacity=".92">
+        <text x="200" y="104" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="74" fill="#14284b" letter-spacing="-2">92</text>
+        <text x="200" y="128" text-anchor="middle" font-family="'Space Mono', monospace" font-size="11" font-weight="700" fill="#14284b" letter-spacing="3">PROMOCIÓN</text>
+      </g>
+      <g transform="translate(108 220)">
+        <path d="M-32 54 q0 -62 32 -62 q32 0 32 62z" fill="#14284b"/>
+        <circle cx="0" cy="-22" r="18" fill="#d99a6c"/>
+        <path d="M-23 -34 l23 -12 23 12 -23 11z" fill="#14284b"/>
+        <path d="M18 -38 v-14" stroke="#edb847" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="-54" r="4" fill="#edb847"/>
+        <path d="M-8 4 q8 14 16 0" fill="none" stroke="#edb847" stroke-width="4"/>
+      </g>
+      <g transform="translate(292 220)">
+        <path d="M-32 54 q0 -62 32 -62 q32 0 32 62z" fill="#2a568c"/>
+        <circle cx="0" cy="-22" r="18" fill="#b97d56"/>
+        <path d="M-23 -34 l23 -12 23 12 -23 11z" fill="#2a568c"/>
+        <path d="M18 -38 v-14" stroke="#f7eedb" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="-54" r="4" fill="#f7eedb"/>
+        <path d="M-8 4 q8 14 16 0" fill="none" stroke="#f7eedb" stroke-width="4"/>
+        <rect x="-52" y="12" width="34" height="9" rx="4.5" fill="#f7eedb" transform="rotate(-14 -52 12)"/>
+      </g>
+      <g transform="translate(200 212)">
+        <path d="M-38 68 q0 -76 38 -76 q38 0 38 76z" fill="#1f4d48"/>
+        <circle cx="0" cy="-26" r="21" fill="#c98a60"/>
+        <path d="M-27 -40 l27 -14 27 14 -27 13z" fill="#1f4d48"/>
+        <path d="M22 -45 v-16" stroke="#edb847" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="-63" r="5" fill="#edb847"/>
+        <path d="M-10 4 q10 17 20 0" fill="none" stroke="#edb847" stroke-width="5"/>
+        <path d="M-12 -10 l12 18 12 -18" fill="none" stroke="#f7eedb" stroke-width="3"/>
+        <path d="M-34 2 q-14 22 -6 38" fill="none" stroke="#1f4d48" stroke-width="12" stroke-linecap="round"/>
+        <rect x="-58" y="36" width="42" height="11" rx="5.5" fill="#f7eedb" transform="rotate(10 -58 36)"/>
+        <path d="M34 2 q16 22 8 38" fill="none" stroke="#1f4d48" stroke-width="12" stroke-linecap="round"/>
+      </g>
+      <g fill="#14284b">
+        <g transform="translate(82 86) rotate(-18)"><path d="M-22 0 l22 -11 22 11 -22 10z"/><path d="M16 -4 v-11" stroke="#edb847" stroke-width="3"/></g>
+        <g transform="translate(322 72) rotate(16)"><path d="M-22 0 l22 -11 22 11 -22 10z" fill="#2a568c"/><path d="M16 -4 v-11" stroke="#f7eedb" stroke-width="3"/></g>
+        <g transform="translate(264 34) rotate(28) scale(.8)"><path d="M-22 0 l22 -11 22 11 -22 10z" fill="#db5a42"/><path d="M16 -4 v-11" stroke="#edb847" stroke-width="3"/></g>
+      </g>
+      <g>
+        <rect x="52" y="116" width="10" height="4" rx="2" fill="#db5a42" transform="rotate(32 52 116)"/>
+        <rect x="336" y="112" width="10" height="4" rx="2" fill="#2f7a70" transform="rotate(-24 336 112)"/>
+        <rect x="154" y="34" width="9" height="4" rx="2" fill="#db5a42" transform="rotate(50 154 34)"/>
+        <rect x="232" y="54" width="9" height="4" rx="2" fill="#2f7a70" transform="rotate(-35 232 54)"/>
+        <circle cx="112" cy="62" r="3" fill="#edb847"/><circle cx="288" cy="94" r="3" fill="#edb847"/><circle cx="352" cy="38" r="3" fill="#db5a42"/><circle cx="64" cy="210" r="3.5" fill="#2a568c"/>
+        <path d="M300 132 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#f7eedb"/>
+        <path d="M98 142 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" fill="#14284b"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="header__inner">
+      <a class="brand" href="#inicio" aria-label="Claret 92, ir al inicio">
+        <svg class="brand__crest" viewBox="0 0 120 140" aria-hidden="true"><use href="#i-crest"/></svg>
+        <span class="brand__text">
+          <strong>Claret ’92</strong>
+          <small>Anuario · Promo 1992</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#carta">La carta</a>
+        <a href="#promo">La promo</a>
+        <a href="#album">El álbum</a>
+        <a href="#historia">La historia</a>
+        <a href="#playlist">Playlist</a>
+        <a href="#muro">El muro</a>
+        <a href="#memorial">Memorial</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost btn--sm header__edit" id="edit-toggle" type="button" aria-pressed="false">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg>
+          <span class="header__edit-label">Personalizar</span>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__ghost">1992</span>
+        <span class="hero__blob hero__blob--one"></span>
+        <span class="hero__blob hero__blob--two"></span>
+        <svg class="hero__doodle hero__doodle--one" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="hero__doodle hero__doodle--two" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="hero__doodle hero__doodle--three" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">
+            <span class="hero__eyebrow-star" aria-hidden="true">★</span>
+            Colegio Claret de Cali <span aria-hidden="true">·</span> Promoción 1992
+          </p>
+          <h1>La amistad <em>no se gradúa.</em></h1>
+          <p class="hero__lead">
+            Un anuario digital para volver al patio, al salón y a esas risas que siguen sonando igual.
+            Más de tres décadas después, aquí seguimos.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#carta">
+              Abrir el anuario
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#promo">
+              Ver a la promo
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+          </div>
+          <dl class="hero__meta">
+            <div><dt>Generación</dt><dd>1992</dd></div>
+            <div><dt>Años de amistad</dt><dd><span data-years-since>34</span> y contando</dd></div>
+            <div><dt>Lugar</dt><dd>Cali, Valle</dd></div>
+          </dl>
+        </div>
+
+        <div class="book-stage" aria-label="Portada ilustrada del anuario Claret 92">
+          <span class="sticker sticker--tag" aria-hidden="true">N° 01 · Edición especial</span>
+          <div class="book">
+            <span class="book__ribbon" aria-hidden="true"></span>
+            <div class="book__pages" aria-hidden="true"></div>
+            <div class="book__cover">
+              <div class="book__spine" aria-hidden="true"></div>
+              <div class="book__inner">
+                <span class="book__star book__star--tl" aria-hidden="true">✦</span>
+                <span class="book__star book__star--tr" aria-hidden="true">✦</span>
+                <svg class="book__crest" viewBox="0 0 120 140" aria-hidden="true"><use href="#i-crest"/></svg>
+                <span class="book__inst">Colegio Claret · Cali</span>
+                <span class="book__title">CLARET</span>
+                <span class="book__year">’92</span>
+                <span class="book__rule" aria-hidden="true"></span>
+                <span class="book__subtitle">Anuario de la promoción</span>
+                <span class="book__place">1992 · Valle del Cauca</span>
+                <svg class="book__skyline" viewBox="0 0 320 74" fill="none" aria-hidden="true">
+                  <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 64 L34 34 L56 50 L92 20 L124 50 L150 34 L182 56 L214 26 L250 52 L284 38 L320 56" fill="currentColor" fill-opacity=".12"/>
+                    <circle cx="256" cy="20" r="11" fill="currentColor" fill-opacity=".25"/>
+                    <path d="M256 4v-3M268 8l2-2M270 20h3M244 8l-2-2M242 20h-3"/>
+                    <path d="M0 64 H320" stroke-width="2"/>
+                    <path d="M28 64 V52 H42 V64 M48 64 V46 H64 V64 M70 64 V54 H86 V64 M232 64 V50 H248 V64 M254 64 V56 H270 V64 M276 64 V48 H292 V64 M298 64 V54 H312 V64"/>
+                    <path d="M52 50 h3 M58 50 h3 M52 55 h3 M58 55 h3 M236 54 h3 M242 54 h3 M280 52 h3 M286 52 h3 M280 57 h3 M286 57 h3"/>
+                    <path d="M112 64 C114 54 114 46 112 38"/>
+                    <path d="M112 38 C104 32 98 34 94 40 M112 38 C118 30 126 31 130 37 M112 38 C108 30 104 28 100 28 M112 38 C118 28 124 28 128 30"/>
+                  </g>
+                </svg>
+                <span class="book__star book__star--bl" aria-hidden="true">✦</span>
+                <span class="book__star book__star--br" aria-hidden="true">✦</span>
+              </div>
+            </div>
+          </div>
+          <div class="seal" aria-hidden="true">
+            <svg class="seal__ring" viewBox="0 0 140 140">
+              <defs><path id="sealCircle" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+              <circle cx="70" cy="70" r="68" fill="#f7efdd" stroke="#13284a" stroke-width="2"/>
+              <circle cx="70" cy="70" r="61" fill="none" stroke="#13284a" stroke-width="1" stroke-dasharray="2 5"/>
+              <text font-family="'Space Mono', monospace" font-size="10.5" font-weight="700" fill="#13284a" letter-spacing="1.6">
+                <textPath href="#sealCircle" startOffset="0">PROMO 1992 ★ CLARET ★ CALI ★ </textPath>
+              </text>
+            </svg>
+            <span class="seal__core">92</span>
+          </div>
+          <span class="sticker sticker--note" aria-hidden="true">Ábrelo. Está lleno de nosotros.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUESINA ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span><span data-years-since>34</span> años después</span><span class="marquee__star">★</span>
+          <span>La promo sigue viva</span><span class="marquee__star">★</span>
+          <span>Claret ’92</span><span class="marquee__star">★</span>
+          <span>Cali, Colombia</span><span class="marquee__star">★</span>
+          <span>Recuerdos que no caducan</span><span class="marquee__star">★</span>
+          <span><span data-years-since>34</span> años después</span><span class="marquee__star">★</span>
+          <span>La promo sigue viva</span><span class="marquee__star">★</span>
+          <span>Claret ’92</span><span class="marquee__star">★</span>
+          <span>Cali, Colombia</span><span class="marquee__star">★</span>
+          <span>Recuerdos que no caducan</span><span class="marquee__star">★</span>
+        </div>
+        <div class="marquee__group">
+          <span><span data-years-since>34</span> años después</span><span class="marquee__star">★</span>
+          <span>La promo sigue viva</span><span class="marquee__star">★</span>
+          <span>Claret ’92</span><span class="marquee__star">★</span>
+          <span>Cali, Colombia</span><span class="marquee__star">★</span>
+          <span>Recuerdos que no caducan</span><span class="marquee__star">★</span>
+          <span><span data-years-since>34</span> años después</span><span class="marquee__star">★</span>
+          <span>La promo sigue viva</span><span class="marquee__star">★</span>
+          <span>Claret ’92</span><span class="marquee__star">★</span>
+          <span>Cali, Colombia</span><span class="marquee__star">★</span>
+          <span>Recuerdos que no caducan</span><span class="marquee__star">★</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 01 · LA CARTA ============ -->
+    <section class="section letter" id="carta">
+      <div class="container letter__grid">
+        <div class="letter__intro reveal">
+          <p class="kicker">01 · Antes de pasar la página</p>
+          <h2>Querida promo: <em>esto es suyo.</em></h2>
+          <p class="lead">
+            Un anuario no es solo una colección de fotos: es la excusa perfecta para devolverle
+            la película a los mejores años. Póngase cómodo, que ya va a empezar.
+          </p>
+          <div class="letter__mini">
+            <span class="letter__mini-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+            </span>
+            <p>Hecho para leer despacio, con café en la mano y buena música de fondo.</p>
+          </div>
+        </div>
+
+        <div class="letter__paper-wrap reveal--fade">
+          <article class="letter-paper">
+            <p class="letter-paper__date">Cali, Valle del Cauca · 1992 — <span data-current-year>2026</span></p>
+            <p class="letter-paper__salute">Querida promoción:</p>
+            <p>
+              Hay días que se quedan para siempre. Un partido en el patio, una tarea copiada a las prisas,
+              una canción en el bus, una mirada en el pasillo, la última izada de bandera. No sabíamos
+              que esos momentos iban a convertirse en nuestra historia.
+            </p>
+            <p>
+              Pasaron los años, cada uno tomó su camino, pero cuando nos encontramos basta una sonrisa
+              para volver al salón. Este anuario es un abrazo a lo que fuimos y a lo que seguimos siendo.
+            </p>
+            <p>
+              Gracias por las risas, por las travesuras, por la paciencia de los profes y por esta amistad
+              que no se graduó en el 92.
+            </p>
+            <p class="letter-paper__sign">
+              Los queremos,
+              <span>La promo del 92</span>
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="stats reveal">
+          <div class="stat">
+            <dt class="stat__label">Año en que nos graduamos</dt>
+            <dd class="stat__num">1992</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__label">Años de amistad (y contando)</dt>
+            <dd class="stat__num" data-years-since>34</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__label">Anécdotas para contar</dt>
+            <dd class="stat__num">+∞</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat__label">Promo inolvidable</dt>
+            <dd class="stat__num">1</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 02 · LA PROMO ============ -->
+    <section class="section section--dark profiles" id="promo">
+      <div class="container">
+        <div class="section-head profiles__head reveal">
+          <div class="profiles__head-text">
+            <p class="kicker">02 · Los protagonistas</p>
+            <h2>Los que hicieron <em>la promo.</em></h2>
+            <p class="lead">
+              Estos son los nombres de la promo. Las historias las ponemos entre todos: cada quien puede
+              sumar su foto, lo que estudió, lo que le gusta hacer y ese recuerdo que lo pinta de cuerpo entero.
+            </p>
+          </div>
+          <p class="profiles__count" id="profiles-count" aria-live="polite">32 compañeros en la lista</p>
+        </div>
+
+        <div class="demo-banner profiles__banner" id="profiles-demo-banner" data-demo-banner="profiles">
+          <p>
+            <strong>Los nombres ya están; las historias las completamos entre todos.</strong>
+            Edita cada tarjeta con su propia voz, con su permiso, o agrega a quien falte.
+          </p>
+          <button class="btn btn--gold btn--sm" type="button" data-enter-edit>Completar perfiles</button>
+        </div>
+
+        <div class="profiles__controls reveal">
+          <div class="search-box">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+            <label class="sr-only" for="profile-search">Buscar compañero por nombre o apodo</label>
+            <input type="search" id="profile-search" placeholder="Buscar por nombre o apodo…" autocomplete="off">
+            <button class="search-box__clear" id="search-clear" type="button" aria-label="Limpiar búsqueda" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+            </button>
+          </div>
+          <div class="filter-chips" id="filter-chips" role="group" aria-label="Filtrar compañeros por categoría"></div>
+          <button class="btn btn--gold btn--sm profiles__add edit-only" id="add-profile-btn" type="button">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+            Agregar compañero
+          </button>
+        </div>
+
+        <div class="profile-grid" id="profile-grid"></div>
+
+        <p class="profiles__hint">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg>
+          ¿Eres tú o falta alguien? Activa <button class="link-btn" type="button" data-enter-edit>«Personalizar»</button> y completa tu tarjeta.
+          Los cambios se guardan en este navegador.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 03 · EL ÁLBUM ============ -->
+    <section class="section album" id="album">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 · Álbum de recuerdos</p>
+          <h2>Momentos que no salen <em>en el boletín.</em></h2>
+          <p class="lead">
+            El patio, el salón, el bus, el recreo, el festival, el grado. Las ilustraciones son de ejemplo:
+            cámbialas por tus fotos y revive esos días con todo y sus nombres.
+          </p>
+        </div>
+
+        <div class="demo-banner album__banner" id="album-demo-banner" data-demo-banner="memories">
+          <p>
+            <strong>Ilustraciones y recuerdos de ejemplo.</strong>
+            Sube las fotos de verdad y escribe lo que pasó en cada una.
+          </p>
+          <button class="btn btn--primary btn--sm" type="button" data-enter-edit>Personalizar álbum</button>
+        </div>
+
+        <div class="album-grid" id="album-grid"></div>
+
+        <div class="album__add edit-only--block">
+          <button class="btn btn--dashed" id="add-memory-btn" type="button">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+            Agregar recuerdo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · LA HISTORIA ============ -->
+    <section class="section timeline-section" id="historia">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 · Nuestro camino</p>
+          <h2>De párvulos a <em>la última izada.</em></h2>
+          <p class="lead">
+            Once años de uniforme, timbre, cuadernos y recreos. Un repaso rápido por la ruta que nos trajo
+            hasta el grado (o por ahí cerquita).
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--gold reveal">
+            <div class="timeline__year">1981<small>El comienzo</small></div>
+            <div class="timeline__rail" aria-hidden="true"><span class="timeline__dot"></span></div>
+            <div class="timeline__card">
+              <span class="timeline__stamp" aria-hidden="true">01</span>
+              <div>
+                <h3>Párvulos</h3>
+                <p>El uniforme nos quedaba enorme, la merienda era lo más importante del día y llorar en la formación estaba permitido. Ahí empezó todo.</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--coral reveal">
+            <div class="timeline__year">1982<small>— 1986</small></div>
+            <div class="timeline__rail" aria-hidden="true"><span class="timeline__dot"></span></div>
+            <div class="timeline__card">
+              <span class="timeline__stamp" aria-hidden="true">02</span>
+              <div>
+                <h3>Primaria</h3>
+                <p>Aprendimos a leer, a hacer filas y a compartir el refrigerio. También descubrimos que el timbre del recreo era la mejor canción del mundo.</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--teal reveal">
+            <div class="timeline__year">1987<small>Bachillerato</small></div>
+            <div class="timeline__rail" aria-hidden="true"><span class="timeline__dot"></span></div>
+            <div class="timeline__card">
+              <span class="timeline__stamp" aria-hidden="true">03</span>
+              <div>
+                <h3>Sexto grado</h3>
+                <p>Llegaron los profes por materias, los cuadernos de cien hojas y la emoción (y el susto) de estrenar bachillerato.</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--blue reveal">
+            <div class="timeline__year">1988<small>— 1991</small></div>
+            <div class="timeline__rail" aria-hidden="true"><span class="timeline__dot"></span></div>
+            <div class="timeline__card">
+              <span class="timeline__stamp" aria-hidden="true">04</span>
+              <div>
+                <h3>La adolescencia</h3>
+                <p>El bus, los partidos, los primeros amores, los exámenes y las tareas hechas en grupo (bueno, en grupo). La promo empezaba a tomar forma.</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--navy reveal">
+            <div class="timeline__year">1992<small>Lo inolvidable</small></div>
+            <div class="timeline__rail" aria-hidden="true"><span class="timeline__dot"></span></div>
+            <div class="timeline__card">
+              <span class="timeline__stamp" aria-hidden="true">05</span>
+              <div>
+                <h3>Grado 11°</h3>
+                <p>Última izada de bandera, foto de promoción, abrazo largo y la promesa de que esto no se iba a acabar. Y no se acabó.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <figure class="quote reveal">
+          <span class="quote__mark" aria-hidden="true">“</span>
+          <blockquote>Lo que aprendimos en el patio no lo enseña el tablero.</blockquote>
+          <figcaption>— La promo del 92</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 05 · PLAYLIST ============ -->
+    <section class="section playlist" id="playlist">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">05 · Banda sonora</p>
+          <h2>Playlist para <em>el bus.</em></h2>
+          <p class="lead">
+            Éxitos que sonaban en 1992, perfectos para volver a esos años. Dale play y sube el volumen
+            (imaginario).
+          </p>
+        </div>
+
+        <div class="playlist__layout">
+          <div class="cassette-stage reveal--fade">
+            <svg class="cassette" viewBox="0 0 520 330" role="img" aria-label="Ilustración de un casete con la etiqueta Claret 92, lado A">
+              <defs>
+                <linearGradient id="cassetteBody" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#21477c"/><stop offset=".55" stop-color="#14284b"/><stop offset="1" stop-color="#0b1b35"/>
+                </linearGradient>
+                <linearGradient id="cassetteLabel" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fff8e8"/><stop offset="1" stop-color="#f0e1c4"/>
+                </linearGradient>
+                <clipPath id="labelClip"><rect x="82" y="54" width="356" height="124" rx="12"/></clipPath>
+              </defs>
+              <ellipse cx="260" cy="304" rx="208" ry="16" fill="#13284a" opacity=".2"/>
+              <rect x="46" y="36" width="428" height="244" rx="24" fill="#0b1b35" opacity=".22"/>
+              <rect x="40" y="26" width="440" height="248" rx="24" fill="url(#cassetteBody)"/>
+              <rect x="52" y="38" width="416" height="224" rx="17" fill="none" stroke="#e9b23e" stroke-width="2" opacity=".55"/>
+              <rect x="82" y="54" width="356" height="124" rx="12" fill="url(#cassetteLabel)"/>
+              <g clip-path="url(#labelClip)"><rect x="82" y="54" width="356" height="12" fill="#d95a42"/><rect x="82" y="66" width="356" height="10" fill="#e9b23e"/></g>
+              <text x="100" y="104" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="28" fill="#13284a" letter-spacing="-.5">CLARET ’92</text>
+              <text x="100" y="122" font-family="'Space Mono', monospace" font-size="9" font-weight="700" fill="#13284a" letter-spacing="1.8">PROMO 1992 · CALI · LADO A</text>
+              <rect x="100" y="134" width="320" height="36" rx="10" fill="#13284a"/>
+              <g transform="translate(156 152)">
+                <circle r="20" fill="#f7efdd"/>
+                <g class="cassette__reel">
+                  <circle r="14" fill="none" stroke="#13284a" stroke-width="3"/>
+                  <path d="M0 -14 V14 M-12.1 -7 L12.1 7 M-12.1 7 L12.1 -7" stroke="#13284a" stroke-width="3" stroke-linecap="round"/>
+                  <circle r="4.5" fill="#13284a"/>
+                </g>
+              </g>
+              <rect x="220" y="143" width="80" height="18" rx="9" fill="#f7efdd" opacity=".22"/>
+              <path d="M232 152 H288" stroke="#e9b23e" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+              <g transform="translate(344 152)">
+                <circle r="20" fill="#f7efdd"/>
+                <g class="cassette__reel">
+                  <circle r="14" fill="none" stroke="#13284a" stroke-width="3"/>
+                  <path d="M0 -14 V14 M-12.1 -7 L12.1 7 M-12.1 7 L12.1 -7" stroke="#13284a" stroke-width="3" stroke-linecap="round"/>
+                  <circle r="4.5" fill="#13284a"/>
+                </g>
+              </g>
+              <path d="M166 246 L190 204 Q194 196 204 196 H316 Q326 196 330 204 L354 246 Z" fill="#0d1c37"/>
+              <path d="M190 230 H330" stroke="#e9b23e" stroke-width="2" opacity=".5"/>
+              <circle cx="226" cy="216" r="3.5" fill="#e9b23e"/><circle cx="294" cy="216" r="3.5" fill="#e9b23e"/>
+              <g fill="#f7efdd" opacity=".55"><circle cx="64" cy="50" r="4"/><circle cx="456" cy="50" r="4"/><circle cx="64" cy="250" r="4"/><circle cx="456" cy="250" r="4"/></g>
+              <g stroke="#0b1b35" stroke-width="1.5"><path d="M62 50 h4 M64 48 v4"/><path d="M454 50 h4 M456 48 v4"/><path d="M62 250 h4 M64 248 v4"/><path d="M454 250 h4 M456 248 v4"/></g>
+              <text x="260" y="265" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8" font-weight="700" fill="#f7efdd" opacity=".6" letter-spacing="2">C · 60 MIN · STEREO · PROMO 92</text>
+              <g fill="#13284a"><path d="M22 74 V46 l16 -4 v26" fill="none" stroke="#13284a" stroke-width="3"/><ellipse cx="17" cy="75" rx="6" ry="4.5"/><ellipse cx="33" cy="71" rx="6" ry="4.5"/></g>
+              <g fill="#d95a42"><path d="M486 62 V38 l14 -4 v24" fill="none" stroke="#d95a42" stroke-width="3"/><ellipse cx="481" cy="63" rx="5" ry="4"/><ellipse cx="495" cy="60" rx="5" ry="4"/></g>
+              <g fill="#13284a"><path d="M492 248 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity=".75"/><path d="M26 200 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity=".75"/></g>
+            </svg>
+          </div>
+
+          <div class="playlist__tracks">
+            <ol class="tracklist" id="tracklist"></ol>
+            <div class="playlist__add edit-only--block">
+              <button class="btn btn--primary btn--sm" id="add-track-btn" type="button">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+                Agregar canción
+              </button>
+            </div>
+            <p class="playlist__foot">Lado A · <span id="tracks-count">6</span> canciones para cantar en el bus</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · EL MURO ============ -->
+    <section class="section wall" id="muro">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">06 · El muro</p>
+          <h2>Firma <em>el anuario.</em></h2>
+          <p class="lead">
+            Un mensaje, una anécdota, una disculpa pendiente o un simple «qué bueno volver a saber de ustedes».
+            Déjalo aquí para que quede en la historia de la promo.
+          </p>
+        </div>
+
+        <div class="demo-banner wall__banner" id="wall-demo-banner" data-demo-banner="messages">
+          <p>
+            <strong>Hay mensajes de ejemplo en el muro.</strong>
+            Los marcados como «ejemplo» son de muestra: bórralos o reemplázalos por los suyos.
+          </p>
+          <button class="btn btn--gold btn--sm" type="button" data-enter-edit>Personalizar muro</button>
+          <button class="btn btn--gold btn--sm edit-only" id="clear-demo-messages" type="button">Borrar mensajes de ejemplo</button>
+        </div>
+
+        <div class="wall__layout">
+          <div class="board reveal--fade">
+            <div class="board__plate">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+              Muro de recuerdos · Promo ’92
+            </div>
+            <div class="notes" id="notes-board"></div>
+          </div>
+
+          <form class="wall-form" id="message-form" novalidate>
+            <h3 class="wall-form__title">Deja tu recuerdo</h3>
+            <p class="wall-form__sub">Se pega al instante en el muro y queda guardado en este navegador.</p>
+            <div class="field">
+              <label for="message-name">Tu nombre</label>
+              <input id="message-name" name="name" type="text" maxlength="40" placeholder="Ej.: Tu nombre" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <div class="field__label-row">
+                <label for="message-text">Tu mensaje</label>
+                <span class="counter" id="message-counter">0 / 280</span>
+              </div>
+              <textarea id="message-text" name="text" rows="4" maxlength="280" placeholder="¿Se acuerdan de cuando…?" required></textarea>
+            </div>
+            <fieldset class="note-color-field">
+              <legend>Color de la nota</legend>
+              <div class="color-options color-options--notes">
+                <input type="radio" name="note-color" id="note-gold" value="gold" checked>
+                <label for="note-gold" class="swatch swatch--gold" title="Amarillo"><span class="sr-only">Amarillo</span></label>
+                <input type="radio" name="note-color" id="note-coral" value="coral">
+                <label for="note-coral" class="swatch swatch--coral" title="Coral"><span class="sr-only">Coral</span></label>
+                <input type="radio" name="note-color" id="note-mint" value="mint">
+                <label for="note-mint" class="swatch swatch--mint" title="Menta"><span class="sr-only">Menta</span></label>
+                <input type="radio" name="note-color" id="note-sky" value="sky">
+                <label for="note-sky" class="swatch swatch--sky" title="Azul"><span class="sr-only">Azul</span></label>
+                <input type="radio" name="note-color" id="note-cream" value="cream">
+                <label for="note-cream" class="swatch swatch--cream" title="Crema"><span class="sr-only">Crema</span></label>
+              </div>
+            </fieldset>
+            <button class="btn btn--primary btn--block" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+              Pegar en el muro
+            </button>
+          </form>
+        </div>
+
+        <p class="wall__hint">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg>
+          ¿Quieres borrar o editar notas? Activa <button class="link-btn" type="button" data-enter-edit>«Personalizar»</button>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 07 · MEMORIAL ============ -->
+    <section class="section memorial" id="memorial">
+      <div class="memorial__bg" aria-hidden="true">
+        <svg class="memorial__star memorial__star--1" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="memorial__star memorial__star--2" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="memorial__star memorial__star--3" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="memorial__star memorial__star--4" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="memorial__star memorial__star--5" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        <svg class="memorial__star memorial__star--6" viewBox="0 0 24 24"><use href="#i-star"/></svg>
+      </div>
+      <div class="container">
+        <div class="section-head memorial__head reveal">
+          <div class="memorial__head-text">
+            <p class="kicker">07 · Memorial</p>
+            <h2>Los que siguen <em>en la promo.</em></h2>
+            <p class="lead">
+              Hay compañeros que no necesitan estar presentes para seguir en cada reunión. Enciendan una
+              velita por ellos —su luz iluminará su foto— y dejemos aquí las palabras que no alcanzamos a decir.
+            </p>
+          </div>
+          <p class="memorial__status" id="memorial-status" aria-live="polite">Toca una velita para encenderla.</p>
+        </div>
+
+        <div class="memorial-grid" id="memorial-grid"></div>
+
+        <div class="memorial__add edit-only--block">
+          <button class="btn btn--ghost-light" id="add-memorial-btn" type="button">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+            Agregar compañero al memorial
+          </button>
+        </div>
+
+        <p class="memorial__note">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+          Las fotos se muestran en blanco y negro y se iluminan con la llamita de la velita. Súbelas en modo
+          edición, con cariño y con el permiso de sus familias.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CIERRE / FOOTER ============ -->
+  <footer class="site-footer" id="cierre">
+    <div class="container footer-cta reveal">
+      <p class="kicker">08 · Nos vemos pronto</p>
+      <h2>La promo sigue <em>viva.</em></h2>
+      <p>
+        Comparte el anuario, etiqueta a quien falta y guarda un abrazo para la próxima reunión.
+        Nos vemos en el patio de siempre, y un abrazo hasta el cielo para los que siguen en la promo.
+      </p>
+      <div class="footer-cta__actions">
+        <button class="btn btn--gold" id="share-btn" type="button">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-share"/></svg>
+          Compartir anuario
+        </button>
+        <button class="btn btn--ghost-light" type="button" data-enter-edit>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pencil"/></svg>
+          Personalizar
+        </button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <a class="footer-brand" href="#inicio" aria-label="Claret 92, volver al inicio">
+        <svg class="footer-brand__crest" viewBox="0 0 120 140" aria-hidden="true"><use href="#i-crest"/></svg>
+        <span>
+          <strong>Claret ’92</strong>
+          <small>Promoción 1992 · Cali</small>
+        </span>
+      </a>
+      <p class="footer-note">
+        Hecho con cariño para la Promoción 1992 del Colegio Claret de Cali. Proyecto independiente:
+        no es una página oficial del colegio. Las ilustraciones de ejemplo se pueden personalizar.
+      </p>
+      <button class="to-top" id="to-top" type="button" aria-label="Volver arriba">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ============ BARRA DE EDICIÓN ============ -->
+  <div class="edit-bar" id="edit-bar" role="region" aria-label="Herramientas de edición" hidden>
+    <div class="edit-bar__status">
+      <span class="edit-bar__dot" aria-hidden="true"></span>
+      <span>
+        <strong>Modo edición</strong>
+        <small>Los cambios se guardan en este navegador.</small>
+      </span>
+    </div>
+    <div class="edit-bar__actions">
+      <button class="edit-bar__btn" id="export-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>
+        <span>Exportar</span>
+      </button>
+      <button class="edit-bar__btn" id="import-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-upload"/></svg>
+        <span>Importar</span>
+      </button>
+      <button class="edit-bar__btn" id="reset-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg>
+        <span>Restablecer</span>
+      </button>
+      <button class="edit-bar__btn edit-bar__btn--primary" id="edit-done-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+        <span>Listo</span>
+      </button>
+    </div>
+    <input type="file" id="import-input" accept="application/json,.json" hidden>
+  </div>
+
+  <!-- ============ DIÁLOGO: VER PERFIL ============ -->
+  <dialog class="modal" id="profile-dialog" aria-labelledby="profile-dialog-title">
+    <div class="modal-card profile-view" id="profile-view"></div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: EDITAR / AGREGAR PERFIL ============ -->
+  <dialog class="modal" id="profile-form-dialog" aria-labelledby="profile-form-title">
+    <div class="modal-card modal-card--form">
+      <div class="form-head">
+        <div>
+          <p class="kicker" id="profile-form-kicker">Directorio</p>
+          <h2 class="form-title" id="profile-form-title">Editar compañero</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <form id="profile-form" class="form-body" novalidate>
+        <input type="hidden" id="profile-id" name="id">
+        <div class="form-media">
+          <div class="form-preview" id="profile-preview" data-color="gold"></div>
+          <div class="form-media__actions">
+            <button class="btn btn--primary btn--sm" id="profile-photo-btn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>
+              Subir foto
+            </button>
+            <button class="btn btn--ghost btn--sm" id="profile-photo-remove" type="button" hidden>Quitar foto</button>
+          </div>
+          <input type="file" id="profile-photo-input" accept="image/*" hidden>
+          <p class="field__hint">Si no subes foto, creamos un retrato con las iniciales y el color que elijas.</p>
+          <fieldset class="color-field">
+            <legend>Color de la tarjeta</legend>
+            <div class="color-options">
+              <input type="radio" name="profile-color" id="pc-gold" value="gold" checked>
+              <label for="pc-gold" class="swatch swatch--gold" title="Dorado"><span class="sr-only">Dorado</span></label>
+              <input type="radio" name="profile-color" id="pc-blue" value="blue">
+              <label for="pc-blue" class="swatch swatch--blue" title="Azul"><span class="sr-only">Azul</span></label>
+              <input type="radio" name="profile-color" id="pc-coral" value="coral">
+              <label for="pc-coral" class="swatch swatch--coral" title="Coral"><span class="sr-only">Coral</span></label>
+              <input type="radio" name="profile-color" id="pc-teal" value="teal">
+              <label for="pc-teal" class="swatch swatch--teal" title="Verde"><span class="sr-only">Verde</span></label>
+              <input type="radio" name="profile-color" id="pc-sky" value="sky">
+              <label for="pc-sky" class="swatch swatch--sky" title="Cielo"><span class="sr-only">Cielo</span></label>
+              <input type="radio" name="profile-color" id="pc-lilac" value="lilac">
+              <label for="pc-lilac" class="swatch swatch--lilac" title="Lila"><span class="sr-only">Lila</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="form-fields">
+          <div class="field-row">
+            <div class="field" id="field-profile-name">
+              <label for="profile-name">Nombre y apellido *</label>
+              <input id="profile-name" name="name" type="text" maxlength="60" placeholder="Ej.: Nombre y apellido" required>
+              <span class="field__error">Escribe al menos el nombre.</span>
+            </div>
+            <div class="field">
+              <label for="profile-nickname">Apodo</label>
+              <input id="profile-nickname" name="nickname" type="text" maxlength="40" placeholder="Ej.: Tu apodo">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="profile-category">Categoría</label>
+              <input id="profile-category" name="category" type="text" list="category-list" maxlength="30" placeholder="Ej.: Cerebritos">
+              <datalist id="category-list">
+                <option value="Fiesta"></option><option value="Cerebritos"></option><option value="Deportistas"></option>
+                <option value="Artistas"></option><option value="Parceros"></option><option value="Líderes"></option>
+              </datalist>
+            </div>
+            <div class="field">
+              <label for="profile-city">Ciudad</label>
+              <input id="profile-city" name="city" type="text" maxlength="40" placeholder="Ej.: Cali">
+            </div>
+          </div>
+          <div class="field">
+            <label for="profile-phrase">Frase célebre</label>
+            <input id="profile-phrase" name="phrase" type="text" maxlength="140" placeholder="Lo que siempre decía en clase…">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="profile-studied">¿Qué estudió?</label>
+              <input id="profile-studied" name="studied" type="text" maxlength="140" placeholder="Ej.: Ingeniería, medicina, arte…">
+            </div>
+            <div class="field">
+              <label for="profile-likes">¿Qué le gusta hacer?</label>
+              <input id="profile-likes" name="likes" type="text" maxlength="200" placeholder="Ej.: Música, bicicleta, cocinar…">
+            </div>
+          </div>
+          <div class="field">
+            <label for="profile-bio">¿Cómo era en el colegio?</label>
+            <textarea id="profile-bio" name="bio" rows="2" maxlength="320" placeholder="Cuéntenos su papel en la promo…"></textarea>
+          </div>
+          <div class="field">
+            <label for="profile-memory">Un recuerdo inolvidable</label>
+            <textarea id="profile-memory" name="memory" rows="2" maxlength="320" placeholder="La anécdota que todos recuerdan…"></textarea>
+          </div>
+          <div class="field">
+            <label for="profile-now">¿Qué es de su vida hoy?</label>
+            <textarea id="profile-now" name="now" rows="2" maxlength="240" placeholder="A qué se dedica, dónde está, qué cuenta…"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
+            <button class="btn btn--primary btn--sm" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+              Guardar compañero
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: EDITAR / AGREGAR RECUERDO ============ -->
+  <dialog class="modal" id="memory-form-dialog" aria-labelledby="memory-form-title">
+    <div class="modal-card modal-card--form">
+      <div class="form-head">
+        <div>
+          <p class="kicker" id="memory-form-kicker">Álbum de recuerdos</p>
+          <h2 class="form-title" id="memory-form-title">Editar recuerdo</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <form id="memory-form" class="form-body" novalidate>
+        <input type="hidden" id="memory-id" name="id">
+        <div class="form-media">
+          <div class="form-preview form-preview--memory" id="memory-preview"></div>
+          <div class="form-media__actions">
+            <button class="btn btn--primary btn--sm" id="memory-photo-btn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>
+              Subir foto
+            </button>
+            <button class="btn btn--ghost btn--sm" id="memory-photo-remove" type="button" hidden>Quitar foto</button>
+          </div>
+          <input type="file" id="memory-photo-input" accept="image/*" hidden>
+          <p class="field__hint">Si no subes foto, puedes escoger una de las ilustraciones de ejemplo.</p>
+        </div>
+
+        <div class="form-fields">
+          <div class="field-row">
+            <div class="field" id="field-memory-title">
+              <label for="memory-title">Título *</label>
+              <input id="memory-title" name="title" type="text" maxlength="60" placeholder="Ej.: El patio" required>
+              <span class="field__error">Ponle un título al recuerdo.</span>
+            </div>
+            <div class="field">
+              <label for="memory-year">Año o época</label>
+              <input id="memory-year" name="year" type="text" maxlength="24" placeholder="Ej.: 1990">
+            </div>
+          </div>
+          <div class="field">
+            <label for="memory-caption">Descripción</label>
+            <textarea id="memory-caption" name="caption" rows="3" maxlength="260" placeholder="¿Qué pasaba en esa foto? ¿Quién aparece?"></textarea>
+          </div>
+          <fieldset class="art-field">
+            <legend>O escoge una ilustración</legend>
+            <div class="art-options" id="memory-art-options">
+              <input type="radio" name="memory-art" id="art-opt-patio" value="patio" checked>
+              <label for="art-opt-patio"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-patio"/></svg><span>El patio</span></label>
+              <input type="radio" name="memory-art" id="art-opt-salon" value="salon">
+              <label for="art-opt-salon"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-salon"/></svg><span>El salón</span></label>
+              <input type="radio" name="memory-art" id="art-opt-bus" value="bus">
+              <label for="art-opt-bus"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-bus"/></svg><span>El bus</span></label>
+              <input type="radio" name="memory-art" id="art-opt-recreo" value="recreo">
+              <label for="art-opt-recreo"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-recreo"/></svg><span>El recreo</span></label>
+              <input type="radio" name="memory-art" id="art-opt-festival" value="festival">
+              <label for="art-opt-festival"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-festival"/></svg><span>El festival</span></label>
+              <input type="radio" name="memory-art" id="art-opt-grado" value="grado">
+              <label for="art-opt-grado"><svg viewBox="0 0 400 300" aria-hidden="true"><use href="#art-grado"/></svg><span>El grado</span></label>
+            </div>
+          </fieldset>
+          <div class="form-actions">
+            <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
+            <button class="btn btn--primary btn--sm" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+              Guardar recuerdo
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: EDITAR / AGREGAR CANCIÓN ============ -->
+  <dialog class="modal" id="track-form-dialog" aria-labelledby="track-form-title">
+    <div class="modal-card modal-card--form modal-card--narrow">
+      <div class="form-head">
+        <div>
+          <p class="kicker" id="track-form-kicker">Banda sonora</p>
+          <h2 class="form-title" id="track-form-title">Agregar canción</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <form id="track-form" class="form-body form-body--single" novalidate>
+        <input type="hidden" id="track-id" name="id">
+        <div class="field" id="field-track-title">
+          <label for="track-title">Canción *</label>
+          <input id="track-title" name="title" type="text" maxlength="80" placeholder="Ej.: November Rain" required>
+          <span class="field__error">Escribe el nombre de la canción.</span>
+        </div>
+        <div class="field">
+          <label for="track-artist">Artista</label>
+          <input id="track-artist" name="artist" type="text" maxlength="80" placeholder="Ej.: Guns N’ Roses">
+        </div>
+        <div class="field">
+          <label for="track-url">Enlace (opcional)</label>
+          <input id="track-url" name="url" type="url" maxlength="500" placeholder="https://… (si lo dejas vacío, creamos una búsqueda en YouTube)">
+        </div>
+        <div class="form-actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
+          <button class="btn btn--primary btn--sm" type="submit">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+            Guardar canción
+          </button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: MENSAJE PARA EL MEMORIAL ============ -->
+  <dialog class="modal" id="memorial-message-dialog" aria-labelledby="memorial-message-title">
+    <div class="modal-card modal-card--form modal-card--narrow memorial-modal">
+      <div class="form-head">
+        <div>
+          <p class="kicker" id="memorial-message-kicker">Memorial · Un mensaje para</p>
+          <h2 class="form-title" id="memorial-message-title">Javier</h2>
+          <p class="memorial-modal__sub" id="memorial-message-sub">En memoria de Javier Enrique Arboleda Bayer</p>
+        </div>
+        <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <form id="memorial-message-form" class="form-body form-body--single" novalidate>
+        <input type="hidden" id="memorial-message-to">
+        <div class="field" id="field-memorial-message-name">
+          <label for="memorial-message-name">Tu nombre *</label>
+          <input id="memorial-message-name" type="text" maxlength="40" placeholder="Ej.: Un compañero de la promo" autocomplete="name" required>
+          <span class="field__error">Escribe tu nombre para firmar el mensaje.</span>
+        </div>
+        <div class="field" id="field-memorial-message-text">
+          <div class="field__label-row">
+            <label for="memorial-message-text">Tu mensaje *</label>
+            <span class="counter" id="memorial-message-counter">0 / 400</span>
+          </div>
+          <textarea id="memorial-message-text" rows="4" maxlength="400" placeholder="Una anécdota, una oración, un «gracias» o simplemente lo que sientes hoy…" required></textarea>
+          <span class="field__error">Escribe unas palabras para él.</span>
+        </div>
+        <p class="memorial-modal__hint">
+          El mensaje se mostrará en su tarjeta del memorial y quedará guardado en este navegador.
+        </p>
+        <div class="form-actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
+          <button class="btn btn--gold btn--sm" type="submit">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+            Dejar mensaje
+          </button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: EDITAR / AGREGAR COMPAÑERO DEL MEMORIAL ============ -->
+  <dialog class="modal" id="memorial-form-dialog" aria-labelledby="memorial-form-title">
+    <div class="modal-card modal-card--form">
+      <div class="form-head">
+        <div>
+          <p class="kicker" id="memorial-form-kicker">Memorial · Editar</p>
+          <h2 class="form-title" id="memorial-form-title">Editar compañero</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-dialog aria-label="Cerrar">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <form id="memorial-form" class="form-body" novalidate>
+        <input type="hidden" id="memorial-id" name="id">
+        <div class="form-media">
+          <div class="form-preview form-preview--memorial" id="memorial-preview"></div>
+          <div class="form-media__actions">
+            <button class="btn btn--primary btn--sm" id="memorial-photo-btn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg>
+              Subir foto
+            </button>
+            <button class="btn btn--ghost btn--sm" id="memorial-photo-remove" type="button" hidden>Quitar foto</button>
+          </div>
+          <input type="file" id="memorial-photo-input" accept="image/*" hidden>
+          <p class="field__hint">La foto se mostrará siempre en blanco y negro; la velita la iluminará al encenderse.</p>
+        </div>
+        <div class="form-fields">
+          <div class="field" id="field-memorial-name">
+            <label for="memorial-name">Nombre completo *</label>
+            <input id="memorial-name" name="name" type="text" maxlength="80" placeholder="Nombre y apellidos" required>
+            <span class="field__error">Escribe el nombre.</span>
+          </div>
+          <div class="field">
+            <label for="memorial-epitaph">Dedicatoria corta</label>
+            <input id="memorial-epitaph" name="epitaph" type="text" maxlength="90" placeholder="Ej.: Siempre en la promo, siempre en el recuerdo.">
+          </div>
+          <div class="field">
+            <label for="memorial-tribute">Lo que siempre recordaremos</label>
+            <textarea id="memorial-tribute" name="tribute" rows="4" maxlength="600" placeholder="Escribe aquí unas palabras en su memoria…"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--ghost btn--sm" type="button" data-close-dialog>Cancelar</button>
+            <button class="btn btn--primary btn--sm" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+              Guardar
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: VER RECUERDO (LIGHTBOX) ============ -->
+  <dialog class="modal lightbox-dialog" id="memory-dialog" aria-labelledby="lightbox-title">
+    <div class="lightbox" id="lightbox"></div>
+  </dialog>
+
+  <!-- ============ DIÁLOGO: CONFIRMACIÓN ============ -->
+  <dialog class="modal" id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <div class="modal-card modal-card--confirm">
+      <h2 class="confirm__title" id="confirm-title">¿Seguro?</h2>
+      <p class="confirm__message" id="confirm-message"></p>
+      <div class="confirm__actions">
+        <button class="btn btn--ghost btn--sm" id="confirm-cancel" type="button">Cancelar</button>
+        <button class="btn btn--danger btn--sm" id="confirm-ok" type="button">Eliminar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="assets/js/datos.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
