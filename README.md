@@ -3,6 +3,9 @@
 Página web al estilo de anuario para la promoción de 1992 del **Colegio Claret de Cali**.  
 Hecha con HTML, CSS y JavaScript puro (sin dependencias ni build): se puede abrir localmente o subir a cualquier hosting estático.
 
+**Página publicada:** [https://markodavid.github.io/anuario-claret-92/](https://markodavid.github.io/anuario-claret-92/)  
+**Repositorio:** [https://github.com/markodavid/anuario-claret-92](https://github.com/markodavid/anuario-claret-92)
+
 ## Cómo verla
 
 ```bash
