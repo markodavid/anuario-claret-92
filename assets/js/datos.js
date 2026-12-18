@@ -14,13 +14,19 @@
  * y luego publicar tus cambios con: npm run publicar -- anuario-claret-92.json
  */
 window.ANUARIO_DATA = {
-  version: "promo-1992-v4",
+  version: "promo-1992-v5",
 
   profiles: [
     { id: "p-adolfo-arias", name: "Adolfo León Arias", category: "Promo ’92", color: "blue" },
     { id: "p-alvaro-perea", name: "Álvaro David Perea", category: "Promo ’92", color: "coral" },
     { id: "p-andres-aroca", name: "Andrés Felipe Aroca", category: "Promo ’92", color: "sky" },
     { id: "p-andres-luna-arce", name: "Andrés Luna Arce", category: "Promo ’92", color: "lilac" },
+    {
+      id: "p-mauricio-aragon",
+      name: "Andrés Mauricio Aragón",
+      category: "Promo ’92",
+      color: "gold"
+    },
     {
       id: "p-andres-rodrigo-escobar",
       name: "Andrés Rodrigo Escobar",
@@ -68,17 +74,27 @@ window.ANUARIO_DATA = {
     { id: "p-juan-david-barbosa", name: "Juan David Barbosa", category: "Promo ’92", color: "teal" },
     {
       id: "p-julian-villegas",
-      name: "Julián Alberto Villegas",
-      category: "Derecho",
+      name: "Julián Alberto Villegas Orozco",
+      category: "Tecnología",
       color: "teal",
-      studied: "Abogado (Universidad Libre, Cali); especialista en Derecho Procesal Civil (Externado), Derecho Comercial (UPB) y Argumentación Jurídica (UAO); magíster en Derecho (Universidad Santiago de Cali).",
-      likes: "El derecho civil, la argumentación jurídica, la academia y la literatura.",
-      now: "Magistrado de la Sala Civil del Tribunal Superior de Cali desde 2005; expresidente de esa sala (2010) y del Tribunal (2017); miembro de la Academia Colombiana de Jurisprudencia.",
-      city: "Cali",
+      bio: "En sus días de colegio soñaba con construir naves espaciales. Su lema: «Nada puede detenerte si de verdad quieres hacer algo».",
+      studied: "Ph.D. en Ciencias de la Computación e Ingeniería (Universidad de Aizu, Japón, 2010); investigador en Ikerbasque - Universidad del País Vasco (2010).",
+      likes: "El sonido espacial, el procesamiento de audio, la psicoacústica, la fonética y la interacción humano-computador; correr y tocar música.",
+      now: "Profesor asociado senior en la Universidad de Aizu (Japón), Departamento de Ciencias de la Computación e Ingeniería; dirige el laboratorio Onkyo, con más de 150 publicaciones y tres patentes en tecnologías de sonido y audio.",
+      city: "Aizu-Wakamatsu, Japón",
       photo: "assets/fotos/julian-villegas.jpg",
-      source: "https://www.uao.edu.co/institucion/egresados/magistrado-de-la-sala-civil-del-tribunal-superior-del-distrito-judicial-de-cali-es-egresado-uao/"
+      source: "https://u-aizu.ac.jp/en/research/faculty/detail?cd=90051&lng=en"
     },
-    { id: "p-julian-parra", name: "Julián Andrés Parra", category: "Promo ’92", color: "blue" },
+    {
+      id: "p-julian-parra",
+      name: "Julián Mauricio Parra Díaz",
+      category: "Empresas",
+      color: "blue",
+      studied: "Fundación Academia de Dibujo Profesional.",
+      now: "Gerente Retail en Pisos ALFA (Colombia).",
+      city: "Cali",
+      source: "https://co.linkedin.com/in/julian-mauricio-parra-diaz-136b709b"
+    },
     {
       id: "p-mario-valverde",
       name: "Mario Valverde",
@@ -101,17 +117,6 @@ window.ANUARIO_DATA = {
       city: "Bogotá",
       photo: "assets/fotos/marko-david-garcia.jpg",
       source: "https://github.com/markodavid"
-    },
-    {
-      id: "p-mauricio-aragon",
-      name: "Mauricio Andrés Aragón",
-      category: "Comunicación",
-      color: "gold",
-      studied: "Comunicación social y periodismo; maestría en Periodismo (2015-2017).",
-      likes: "Los medios, los contenidos digitales, las estrategias de comunicación y las buenas noticias.",
-      now: "Director digital de NTN24; antes trabajó en Colprensa (2017-2019) y en el Canal RCN.",
-      city: "Bogotá",
-      source: "https://co.linkedin.com/in/mauricio-aragon"
     },
     {
       id: "p-mauricio-castano",

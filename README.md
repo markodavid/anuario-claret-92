@@ -48,12 +48,14 @@ También puedes abrir `index.html` directamente en el navegador, aunque algunos 
 | Andrés Rodrigo Escobar | Literatura, teatro, escritura y foto de autor | [AutoresEditores](https://www.autoreseditores.com/andresrodrigoescobar) · [Cazvid](https://cazvid.com/es/cazume/andres-rodrigo-escobar-arias-ba8e63) |
 | Hans Michael Christensen | Coordinador de Operaciones, Bogotá | [LinkedIn público](https://co.linkedin.com/in/hans-christensen-a23a4b147) |
 | John Jairo Alcántara | Ventas y trade marketing, Cali | [LinkedIn público](https://co.linkedin.com/in/john-jairo-alc%C3%A1ntara-rojas-ab096284) |
-| Julián Alberto Villegas | Trayectoria como magistrado, formación y foto | [UAO Egresados](https://www.uao.edu.co/institucion/egresados/magistrado-de-la-sala-civil-del-tribunal-superior-del-distrito-judicial-de-cali-es-egresado-uao/) |
+| Julián Alberto Villegas Orozco | Docencia e investigación en la Universidad de Aizu (Japón), formación, intereses y foto | [University of Aizu](https://u-aizu.ac.jp/en/research/faculty/detail?cd=90051&lng=en) · [Univalle](https://www.univalle.edu.co/proyeccion-internacional/univalle-convenio-universidad-de-japon) |
+| Julián Mauricio Parra Díaz | Gerencia Retail en Pisos ALFA y formación en la Fundación Academia de Dibujo Profesional | [LinkedIn público](https://co.linkedin.com/in/julian-mauricio-parra-diaz-136b709b) |
 | Mario Valverde | Persianas y Más / Valverde Obras, Cali, y foto de perfil pública | [Facebook](https://www.facebook.com/mario.valverde.353/) · [Instagram](https://www.instagram.com/valverdeobras/) |
 | Marko David García | HISP Colombia, GitHub, ubicación y avatar público | [GitHub](https://github.com/markodavid) |
-| Mauricio Andrés Aragón | Periodismo y medios digitales | [LinkedIn público](https://co.linkedin.com/in/mauricio-aragon) · [Fundación ANDI](https://www.facebook.com/FundacionANDI/videos/mauricio-arag%C3%B3n-colprensa/306131309892389/) |
 | Mauricio Castaño Mesa | Odontología, cirugía oral y maxilofacial | [MedicosDoc](https://medicosdoc.com/perfil-medico/5510/mauricio-castano-mesa/odontologo-medellin) · [SciELO](https://www.scielo.org.mx/j/rom/a/FkShpgswRmTrYkrVSksdrYk/?lang=es) |
 | Jaime Alberto Álvarez Upegui (memorial) | Junta directiva de Impretics EICE y gerencia de la E.R.T. | [Impretics EICE (archivo)](https://web.archive.org/web/20231128191822/https://impretics.gov.co/jaime-alberto-alvarez-upegui-q-e-p-d/) · [Asamblea del Valle](https://asamblea.valledelcauca.gov.co/publicaciones/12454/durante-debate-de-control-politico-empresa-de-recursos-tecnologicos-ert-anuncio-que-cerrara-el-2010-con-superavit-de-102-millones-comision-de-diputados-acompanara-proceso-de-fortalecimiento-financiero-de-la-entidad/) |
+
+**Pendiente:** *Andrés Mauricio Aragón* quedó sin datos públicos asignados. Hay varios perfiles con ese nombre (Bogotá, Ibagué) y no hay suficiente información para saber cuál corresponde a la promoción; si se confirma su perfil de LinkedIn o su ciudad/empresa, se agrega.
 
 ## Personalizar el anuario
 
